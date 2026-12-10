@@ -1,7 +1,7 @@
 # Raw Official UK Government Data Files (`data/raw/`)
 
 > **WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA.**
-> Every file in this folder was downloaded **unmodified** directly from official `gov.uk` / `ons.gov.uk` servers on **2026-12-10 18:41:36 UTC** with SHA-256 verification.
+> Every file in this folder was downloaded **unmodified** directly from official `gov.uk` / `ons.gov.uk` servers on **2026-12-10 19:02:50 UTC** with SHA-256 verification.
 
 | Raw Official File (Click to Inspect) | Official UK Agency | Size | Direct Original Portal | What It Proves |
 | :--- | :--- | :---: | :--- | :--- |
@@ -16,6 +16,12 @@
 | [`govuk_bnu_sponsor_licence_revoked_dec2026.json`](govuk_bnu_sponsor_licence_revoked_dec2026.json) | UK Home Office (Official GOV.UK Release) | 15.5 KB | [Official GOV.UK / ONS Page ↗](https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked) | Official GOV.UK announcement confirming BNU's international student sponsor licence revocation on Dec 3, 2026. |
 | [`govuk_hs2_parliament_report_may2026.json`](govuk_hs2_parliament_report_may2026.json) | Department for Transport (GOV.UK) | 61.6 KB | [Official GOV.UK / ONS Page ↗](https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026) | Official DfT HS2 6-Monthly Report to Parliament (May 2026) documenting the £87.7B-£102.7B cost blowout & delays. |
 | [`govuk_environment_agency_sewage_2025_2026.json`](govuk_environment_agency_sewage_2025_2026.json) | Environment Agency (GOV.UK) | 19.5 KB | [Official GOV.UK / ONS Page ↗](https://www.gov.uk/government/news/fewer-and-shorter-storm-overflow-spills-in-2025-new-monitoring-data-shows) | Official Environment Agency storm overflow monitoring release documenting hundreds of thousands of raw sewage spills. |
+| [`moj_criminal_courts_q3_2026_tables.ods`](moj_criminal_courts_q3_2026_tables.ods) | Ministry of Justice (GOV.UK — Published 10 Dec 2026) | 374.7 KB | [Official GOV.UK / ONS Page ↗](https://www.gov.uk/government/statistics/criminal-court-statistics-quarterly-july-to-september-2026) | Official Q3 2026 Criminal Court Statistics ODS documenting the historic Crown Court open-case backlog. |
+| [`moj_prison_population_weekly_7dec2026.ods`](moj_prison_population_weekly_7dec2026.ods) | Ministry of Justice (GOV.UK — 7 Dec 2026) | 9.5 KB | [Official GOV.UK / ONS Page ↗](https://www.gov.uk/government/publications/prison-population-weekly-estate-figures-2026) | Official 7 Dec 2026 weekly prison estate bulletin proving extreme overcrowding near 99% usable capacity. |
+| [`ons_long_term_sick_lf69.csv`](ons_long_term_sick_lf69.csv) | Office for National Statistics (ONS) | 9.9 KB | [Official GOV.UK / ONS Page ↗](https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity) | Official ONS LF69 CSV proving ~2.7 million working-age Britons are out of the workforce due to long-term sickness. |
+| [`ons_economic_inactivity_rate_lf2s.csv`](ons_economic_inactivity_rate_lf2s.csv) | Office for National Statistics (ONS) | 16.4 KB | [Official GOV.UK / ONS Page ↗](https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity) | Official ONS LF2S CSV proving ~20.8%-20.9% (over 1 in 5) of working-age Britons are economically inactive. |
+| [`dfe_raac_crumbling_schools.xlsx`](dfe_raac_crumbling_schools.xlsx) | Department for Education (GOV.UK) | 94.2 KB | [Official GOV.UK / ONS Page ↗](https://www.gov.uk/government/publications/reinforced-autoclaved-aerated-concrete-raac-management-information) | Official DfE workbook listing 230+ British schools & colleges built with collapsing RAAC concrete. |
+| [`govuk_desnz_energy_prices_sep2026.json`](govuk_desnz_energy_prices_sep2026.json) | Dept for Energy Security & Net Zero (GOV.UK) | 14.2 KB | [Official GOV.UK / ONS Page ↗](https://www.gov.uk/government/statistics/quarterly-energy-prices-september-2026) | Official DESNZ September 2026 Quarterly Energy Prices release confirming UK electricity among the costliest in the developed world. |
 
 ## Reproduce These Exact Downloads Yourself
 ```bash

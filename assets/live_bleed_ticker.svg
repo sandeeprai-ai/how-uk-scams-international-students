@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="74" viewBox="0 0 1100 74">
+  <rect x="2" y="2" width="1096" height="70" rx="10" fill="#0B0E14" stroke="#2D151D" stroke-width="1.8"/>
+  <!-- Live blinking crimson LED -->
+  <circle cx="28" cy="37" r="6" fill="#FF1E38">
+    <animate attributeName="opacity" values="1;0.15;1" dur="1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="800" fill="#FF1E38">LIVE AUDIT</text>
+  <line x1="132" y1="14" x2="132" y2="60" stroke="#283040" stroke-width="1.5"/>
+
+  <!-- Tile 1 -->
+  <text x="245" y="30" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="900" fill="#FF1E38">
+    £3.06 TRILLION DEBT
+    <animate attributeName="fill" values="#FF1E38;#FF5722;#FFB020;#FF1E38" dur="3s" repeatCount="indefinite"/>
+  </text>
+  <text x="245" y="52" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#9BA4B5">95.8% GDP • +£46.9B in 1 Mo (ONS)</text>
+  <line x1="365" y1="14" x2="365" y2="60" stroke="#283040" stroke-width="1.5"/>
+
+  <!-- Tile 2 -->
+  <text x="485" y="30" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="900" fill="#FF5722">
+    +941% ILR / +752% VISA
+    <animate attributeName="fill" values="#FF5722;#FFB020;#FF1E38;#FF5722" dur="3s" repeatCount="indefinite"/>
+  </text>
+  <text x="485" y="52" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#9BA4B5">Exact Oct 2026 Home Office ODS</text>
+  <line x1="605" y1="14" x2="605" y2="60" stroke="#283040" stroke-width="1.5"/>
+
+  <!-- Tile 3 -->
+  <text x="725" y="30" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="900" fill="#FFB020">
+    83,055 COURT BACKLOG
+    <animate attributeName="fill" values="#FFB020;#FF1E38;#FF5722;#FFB020" dur="3s" repeatCount="indefinite"/>
+  </text>
+  <text x="725" y="52" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#9BA4B5">97.8% Full Prisons (Dec 2026 MoJ)</text>
+  <line x1="845" y1="14" x2="845" y2="60" stroke="#283040" stroke-width="1.5"/>
+
+  <!-- Tile 4 -->
+  <text x="970" y="30" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="16" font-weight="900" fill="#FF1E38">
+    107,926 RACE HATE
+    <animate attributeName="fill" values="#FF1E38;#FF006E;#FFB020;#FF1E38" dur="3s" repeatCount="indefinite"/>
+  </text>
+  <text x="970" y="52" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#9BA4B5">2.74M Sick • 7.4M NHS • 4M Poor Kids</text>
+</svg>

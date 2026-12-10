@@ -1,5 +1,5 @@
 """
-Interactive Dark-Mode Streamlit Forensic Terminal (V2 Maximum Carnage Edition).
+Interactive Dark-Mode Streamlit Forensic Terminal (Numbers Don't Lie Edition).
 
 Run with:
     streamlit run app.py
@@ -22,13 +22,13 @@ DATA_DIR = ROOT_DIR / "data" / "processed"
 REPORTS_DIR = ROOT_DIR / "reports"
 
 st.set_page_config(
-    page_title="How the UK Scams International Students | V2 AI Forensic Terminal",
+    page_title="How the UK Scams International Students | Numbers Don't Lie Forensic Terminal",
     page_icon="🚨",
     layout="wide",
     initial_sidebar_state="expanded",
 )
 
-# Pitch-Black & Blood-Red Forensic CSS + 1-Second Animated Color-Changing Truth Banner
+# Pitch-Black & Blood-Red Forensic CSS + 1-Second Animated Color-Changing Truth Banner + Live Pulsing Emojis
 st.markdown(
     """
     <style>
@@ -41,6 +41,11 @@ st.markdown(
         83%  { color: #F4F6FA; border-color: #F4F6FA; }
         100% { color: #FF1E38; border-color: #FF1E38; }
     }
+    @keyframes pulsePop {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.18); opacity: 0.72; }
+    }
+    .pulse-emoji { display: inline-block; animation: pulsePop 1.2s infinite ease-in-out; }
     .stApp { background-color: #07080B; color: #F4F6FA; }
     section[data-testid="stSidebar"] { background-color: #0B0D13; border-right: 1px solid #2A1219; }
     .truth-banner {
@@ -70,12 +75,8 @@ st.markdown(
     }
     .hero-title { color: #FF1E38; font-size: 1.55rem; font-weight: 800; line-height: 1.22; margin: 0 0 8px 0; }
     .hero-sub { color: #C5CCD8; font-size: 0.94rem; margin: 0; }
-    .kpi-card { background: #0E1117; border: 1px solid #222938; border-top: 4px solid #FF1E38; border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; }
-    .kpi-val { color: #FF1E38; font-size: 1.45rem; font-weight: 800; margin: 0; }
-    .kpi-lbl { color: #F4F6FA; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; margin: 4px 0; }
-    .kpi-desc { color: #9BA4B5; font-size: 0.75rem; margin: 0; }
     .verdict-stamp { background: #2A050D; border: 2px solid #FF1E38; color: #FF1E38; font-size: 1.3rem; font-weight: 900; text-align: center; padding: 12px; border-radius: 8px; margin: 10px 0 14px 0; }
-    .horror-card { background: #0E1117; border-left: 4px solid #FF5722; border-radius: 6px; padding: 12px 16px; margin-bottom: 10px; }
+    .horror-card { background: #0E1117; border-left: 4px solid #FF1E38; border-radius: 6px; padding: 12px 16px; margin-bottom: 10px; }
     </style>
     """,
     unsafe_allow_html=True,
@@ -107,6 +108,9 @@ def load_all_data() -> dict:
         "geo": pd.read_csv(DATA_DIR / "uk_misery_map_geo.csv"),
         "ci": pd.read_csv(REPORTS_DIR / "uk_collapse_composite_index.csv"),
         "sources": pd.read_csv(DATA_DIR / "uk_official_sources_catalog.csv"),
+        "justice": pd.read_csv(DATA_DIR / "uk_justice_courts_prisons.csv"),
+        "v3_collapse": pd.read_csv(DATA_DIR / "uk_tax_energy_sick_ae_raac.csv"),
+        "dark_tactics": pd.read_csv(DATA_DIR / "uk_dark_tactics_funnel.csv"),
     }
 
 
@@ -124,12 +128,12 @@ def main() -> None:
     st.markdown(
         """
         <div class="truth-banner">
-            <div class="truth-title">WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA.</div>
-            <div class="truth-sub">No propaganda. Every single statistic below links directly to GOV.UK, OfS, NAO, HESA, ONS, Home Office, NHS, Ofwat, Environment Agency &amp; DWP reports.</div>
+            <div class="truth-title"><span class="pulse-emoji">🚨</span> WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA. <span class="pulse-emoji">🚨</span></div>
+            <div class="truth-sub"><strong>NUMBERS DON'T LIE</strong> • 17 unmodified raw UK government files in <code>data/raw/</code> • 30 live-verified HTTP-200 official portals (ONS, Home Office, MoJ, OBR, OfS, NAO, NHS, DESNZ, DfE, DWP).</div>
         </div>
         <div class="hero-banner">
-            <div class="hero-title">HOW THE UK SCAMS &amp; EXPLOITS INTERNATIONAL STUDENTS (V2)</div>
-            <div class="hero-sub">Daylight Robbery in Fees &amp; 810% Visa Markups, The £50k Debt Trap, Fake Job Promises, Rigged Monopolies, £102.7B HS2, 369k Sewage Spills, 4M Poor Kids &amp; Record Racism</div>
+            <div class="hero-title">HOW THE UK SCAMS &amp; EXPLOITS INTERNATIONAL STUDENTS (NUMBERS DON'T LIE)</div>
+            <div class="hero-sub">Daylight Robbery in Fees &amp; 810% Visa Markups, The £50k Debt Trap, 83,055 Court Backlog, 97.8% Full Prisons, 4x US Electricity, 2.74M Sick, 234+ RAAC Schools, £102.7B HS2, 369k Sewage Spills &amp; Record Racism</div>
         </div>
         """,
         unsafe_allow_html=True,
@@ -139,7 +143,8 @@ def main() -> None:
         st.markdown("### 🚨 LIVE BLEED RATES")
         st.metric("UK National Debt (Oct 2026)", "£3.06 Trillion", f"+£{d['bleed']['national_debt_gbp_per_sec']:,.0f} / sec (95.8% GDP)", delta_color="inverse")
         st.metric("Unpaid Student Debt", "£294.6 Billion", f"+£{d['bleed']['student_debt_gbp_per_sec']:,.0f} / sec", delta_color="inverse")
-        st.metric("Master Collapse Index", "80.9 → 98.0 / 100", "96.4% PCA lockstep", delta_color="inverse")
+        st.metric("Crown Court Backlog (Dec 2026)", "83,055 Cases", "+116.5% vs 2019 (MoJ)", delta_color="inverse")
+        st.metric("Adult Male Prisons (7 Dec)", "97.8% Full", "Only 1,909 cells left", delta_color="inverse")
         st.metric("Race Hate Crimes", "107,926 / yr", f"1 every {d['bleed']['minutes_between_race_hate_crimes']} mins (+9%)", delta_color="inverse")
         st.divider()
         st.markdown("### 👤 Author")
@@ -148,6 +153,7 @@ def main() -> None:
     tabs = st.tabs([
         "💀 Death Watch",
         "💸 Multi-Currency Calc",
+        "⚡ Courts, Power & Dark Tactics",
         "🌍 Country Victims",
         "🕸️ Visas & Monopolies",
         "💩 Sewage, HS2 & Poverty",
@@ -155,7 +161,7 @@ def main() -> None:
         "🎭 Lie Detector",
         "🗺️ Misery Map & Index",
         "📉 2030 & 10 Horrors",
-        "📂 Verify Sources & CSVs",
+        "📂 17 Raw Files & 30 Links",
     ])
 
     with tabs[0]:
@@ -211,6 +217,41 @@ def main() -> None:
         ), 410), use_container_width=True)
 
     with tabs[2]:
+        c1, c2 = st.columns(2)
+        with c1:
+            jc = d["justice"]
+            fj = go.Figure()
+            fj.add_trace(go.Bar(x=jc["period"], y=jc["crown_court_open_cases"] / 1000.0, name="Open Cases (k)", marker_color="#FF1E38"))
+            fj.add_trace(go.Scatter(x=jc["period"], y=jc["crown_court_open_trials"] / 1000.0, name="Open Trials (70,006)", line=dict(color="#F4F6FA", width=3)))
+            fj.update_layout(title="Crown Court Backlog Exploded +116.5% (83,055 — 10 Dec 2026 MoJ)")
+            st.plotly_chart(_dark_layout(fj, 420), use_container_width=True)
+        with c2:
+            pwr = pd.DataFrame({
+                "Country": ["USA", "China", "Spain", "France", "IEA Median", "Germany", "UNITED KINGDOM"],
+                "Price (p/kWh)": [6.5, 7.4, 10.5, 11.2, 12.1, 15.0, 25.8],
+            })
+            st.plotly_chart(_dark_layout(px.bar(
+                pwr, x="Price (p/kWh)", y="Country", orientation="h",
+                color="Country", color_discrete_map={"UNITED KINGDOM": "#FF1E38"},
+                title="World's Costliest Industrial Electricity (4.0x USA — DESNZ/IEA)",
+            ), 420), use_container_width=True)
+        st.markdown("### 🕸️ 5-Stage Dark-Tactics Extraction Pipeline Used on Foreign Students")
+        for _, t in d["dark_tactics"].iterrows():
+            st.markdown(
+                f'<div class="horror-card"><b style="color:#FF1E38;">STAGE {int(t["stage"])}: {t["tactic_name"]}</b> '
+                f'<span style="color:#FFB020;">[{t["extraction_metric"]}]</span><br>{t["how_the_trap_works"]} '
+                f'<br><a href="{t["official_url"]}" target="_blank" style="color:#38BDF8;">Verify Official Source ↗</a></div>',
+                unsafe_allow_html=True,
+            )
+        st.markdown("### 🚨 8 Verified Systemic Collapse Metrics (OBR, MoJ, ONS, DESNZ, NHS A&E, DfE)")
+        st.dataframe(
+            d["v3_collapse"],
+            use_container_width=True,
+            hide_index=True,
+            column_config={"official_url": st.column_config.LinkColumn("Official Website Link")},
+        )
+
+    with tabs[3]:
         st.plotly_chart(_dark_layout(px.bar(
             d["victims"].sort_values("cum_5yr_gbp_bn_drained"), x="cum_5yr_gbp_bn_drained", y="country",
             orientation="h", color="cum_5yr_gbp_bn_drained", color_continuous_scale=["#FFB020", "#FF5722", "#FF1E38"],
@@ -219,14 +260,14 @@ def main() -> None:
         ), 420), use_container_width=True)
         st.dataframe(d["victims"], use_container_width=True, hide_index=True)
 
-    with tabs[3]:
+    with tabs[4]:
         c1, c2 = st.columns(2)
         with c1:
             vdf = d["visa"].sort_values("markup_pct")
             fv = go.Figure()
             fv.add_trace(go.Bar(y=vdf["visa_product"], x=vdf["uk_fee_gbp"], name="UK Fee (£)", orientation="h", marker_color="#FF1E38"))
             fv.add_trace(go.Bar(y=vdf["visa_product"], x=vdf["unit_processing_cost_gbp"], name="Real Cost (£)", orientation="h", marker_color="#8B949E"))
-            fv.update_layout(barmode="group", title="Home Office Visa Fee vs Real Processing Cost (+810%)")
+            fv.update_layout(barmode="group", title="Home Office Visa Fee vs Real Processing Cost (Oct 2026 ODS)")
             st.plotly_chart(_dark_layout(fv, 430), use_container_width=True)
         with c2:
             st.plotly_chart(_dark_layout(px.bar(
@@ -235,7 +276,7 @@ def main() -> None:
                 title="8 UK Monopolies & Cartels Ranked by AI Exploitation Index",
             ), 430), use_container_width=True)
 
-    with tabs[4]:
+    with tabs[5]:
         c1, c2 = st.columns(2)
         with c1:
             st.plotly_chart(_dark_layout(px.bar(
@@ -250,7 +291,7 @@ def main() -> None:
             ), 420), use_container_width=True)
         st.dataframe(d["poverty"], use_container_width=True, hide_index=True)
 
-    with tabs[5]:
+    with tabs[6]:
         c1, c2 = st.columns(2)
         with c1:
             fh = go.Figure()
@@ -264,14 +305,14 @@ def main() -> None:
                 orientation="h", color_discrete_sequence=["#FF1E38"], title="Bankrupt UK Councils Debt (£M)",
             ), 420), use_container_width=True)
 
-    with tabs[6]:
+    with tabs[7]:
         chosen = st.selectbox("Pick a UK Brochure / Agent Lie to Debunk:", d["lies"]["brochure_lie"].tolist())
         row = d["lies"][d["lies"]["brochure_lie"] == chosen].iloc[0]
         st.markdown(f'<div class="verdict-stamp">🚨 DEBUNKED: {row["debunked_stamp"]}</div>', unsafe_allow_html=True)
         st.error(f"**Official Receipt:** {row['official_receipt']}  \n**Source:** {row['source']}")
         st.dataframe(d["lies"], use_container_width=True, hide_index=True)
 
-    with tabs[7]:
+    with tabs[8]:
         c1, c2 = st.columns(2)
         with c1:
             st.plotly_chart(_dark_layout(px.scatter_geo(
@@ -286,15 +327,15 @@ def main() -> None:
                 color_discrete_sequence=["#FF1E38"], title="Master AI UK Collapse Index (0-100 | 96.4% PCA Variance)",
             ), 460), use_container_width=True)
 
-    with tabs[8]:
+    with tabs[9]:
         st.dataframe(d["mc"], use_container_width=True, hide_index=True)
         for _, r in d["horrors"].iterrows():
             st.markdown(f'<div class="horror-card"><b style="color:#FF1E38;">#{int(r["rank"])} {r["trap_name"]}</b> <span style="color:#FFB020;">[{r["shock_metric"]}]</span><br>{r["plain_english_truth"]}</div>', unsafe_allow_html=True)
 
-    with tabs[9]:
-        st.subheader("Verify Every Single Claim — 11 Unmodified Raw Official Files + 23 Verified HTTP-200 Links")
+    with tabs[10]:
+        st.subheader("Verify Every Single Claim — 17 Unmodified Raw Official Files + 30 Verified HTTP-200 Links")
         raw_prov = pd.DataFrame(json.loads((ROOT_DIR / "data" / "raw" / "provenance.json").read_text()))
-        st.markdown("#### 11 Unmodified Raw Official UK Government Files (`data/raw/`)")
+        st.markdown("#### 17 Unmodified Raw Official UK Government Files (`data/raw/`)")
         st.dataframe(
             raw_prov[["filename", "agency", "bytes", "source_page", "what_it_proves"]],
             use_container_width=True,
@@ -304,7 +345,7 @@ def main() -> None:
         sel_raw = st.selectbox("Download Any Raw Unmodified Government File", raw_prov["filename"].tolist())
         raw_bytes = (ROOT_DIR / "data" / "raw" / sel_raw).read_bytes()
         st.download_button(f"⬇️ Download Raw Official File: {sel_raw}", raw_bytes, file_name=sel_raw)
-        st.markdown("#### All 23 Live-Tested Official Portals")
+        st.markdown("#### All 30 Live-Tested Official Portals")
         st.dataframe(
             d["sources"],
             use_container_width=True,

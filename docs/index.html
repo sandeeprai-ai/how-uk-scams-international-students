@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>How the UK Scams &amp; Exploits International Students | V2 Forensic Terminal</title>
+  <title>How the UK Scams &amp; Exploits International Students | Numbers Don't Lie Forensic Terminal</title>
   <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
   <script src="./data.js"></script>
   <style>
@@ -43,6 +43,15 @@
     }
     .ticker-item strong { color: var(--crimson); }
     .ticker-item span.rate { color: var(--amber); margin-left: 4px; }
+    @keyframes pulsePop {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.18); opacity: 0.72; }
+    }
+    .pulse-emoji { display: inline-block; animation: pulsePop 1.2s infinite ease-in-out; }
+    .live-dot {
+      display: inline-block; width: 8px; height: 8px; border-radius: 50%;
+      background: #FF1E38; margin-right: 6px; animation: pulsePop 1s infinite ease-in-out;
+    }
     .container { max-width: 1460px; margin: 0 auto; padding: 18px 22px 60px; }
 
     /* 1-Second Dynamic Color-Changing Truth Banner */
@@ -165,39 +174,40 @@
 </head>
 <body>
   <div class="ticker-bar">
-    <div class="ticker-item">UK NATIONAL DEBT: <strong id="tick-nat">£3,020,000,000,000</strong> <span class="rate">(+£3,647/sec)</span></div>
+    <div class="ticker-item"><span class="live-dot"></span>UK NATIONAL DEBT: <strong id="tick-nat">£3,058,300,000,000</strong> <span class="rate">(+£3,647/sec)</span></div>
     <div class="ticker-item">UNPAID STUDENT DEBT: <strong id="tick-stu">£294,600,000,000</strong> <span class="rate">(+£634/sec)</span></div>
+    <div class="ticker-item">COURTS &amp; PRISONS: <strong>83,055 BACKLOG | 97.8% FULL</strong> <span class="rate">(DEC 2026 MoJ)</span></div>
     <div class="ticker-item">RACE HATE CRIMES: <strong>107,926 / YR</strong> <span class="rate">(1 EVERY 4.9 MINS)</span></div>
-    <div class="ticker-item">UK COLLAPSE INDEX: <strong>80.9 → 98.0/100</strong> <span class="rate">(96.4% PCA LOCKSTEP)</span></div>
   </div>
 
   <div class="container">
-    <!-- 1-SECOND COLOR-CHANGING TRUTH BANNER -->
+    <!-- 1-SECOND COLOR-CHANGING TRUTH BANNER (VERY TOP) -->
     <div id="truth-banner" class="truth-banner">
-      <div id="truth-headline" class="truth-headline">WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA.</div>
-      <p class="truth-sub">No propaganda. No cover-ups. Every single claim links directly to its original GOV.UK, OfS, NAO, HESA, ONS, Home Office, NHS, Ofwat, Environment Agency, DWP &amp; FOI report (see Tab 10 to verify or download every CSV).</p>
+      <div id="truth-headline" class="truth-headline"><span class="pulse-emoji">🚨</span> WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA. <span class="pulse-emoji">🚨</span></div>
+      <p class="truth-sub"><strong>NUMBERS DON'T LIE</strong> • No propaganda. No cover-ups. <strong>17 unmodified raw UK government files</strong> in <code>data/raw/</code> + <strong>30 live-tested HTTP-200 official portals</strong> (see Tab 11 to verify or download every file).</p>
     </div>
 
     <div class="hero">
-      <div class="hero-badge">V2 MAXIMUM CARNAGE FORENSIC AI TERMINAL • 8 ML ENGINES • 15 VERIFIED DATASETS • ZERO POSITIVE SPIN</div>
+      <div class="hero-badge"><span class="pulse-emoji">🔥</span> NUMBERS DON'T LIE FORENSIC AI TERMINAL • 8 ML ENGINES • 17 RAW GOV.UK FILES • 30 VERIFIED LINKS • ZERO POSITIVE SPIN</div>
       <h1><span>How the UK Scams &amp; Exploits International Students:</span> Daylight Robbery in Fees &amp; 810% Visa Markups, The £50k Debt Trap, Fake Job Promises, Rigged Monopolies &amp; How a Broke UK Is Collapsing</h1>
-      <p>Authored by <a href="https://github.com/sandeeprai-ai" style="color:#FF1E38;font-weight:800;text-decoration:none">Sandeep Rai (@sandeeprai-ai)</a> • All 10 collapse pillars verified against official UK public records (Dec 2026).</p>
+      <p>Authored by <a href="https://github.com/sandeeprai-ai" style="color:#FF1E38;font-weight:800;text-decoration:none">Sandeep Rai (@sandeeprai-ai)</a> • All 13 systemic collapse pillars verified directly against official UK government releases (Dec 2026).</p>
     </div>
 
     <div class="kpi-grid">
-      <div class="kpi-card"><div class="kpi-num">£3.06T</div><div class="kpi-title">UK Debt (Oct 2026)</div><div class="kpi-sub">95.8% GDP (+£46.9B in 1 mo)</div></div>
-      <div class="kpi-card"><div class="kpi-num">£294.6B</div><div class="kpi-title">Student Loan Hole</div><div class="kpi-sub">+£20B/yr; 150k owe &gt;£100k</div></div>
-      <div class="kpi-card orange"><div class="kpi-num">+941%</div><div class="kpi-title">ILR / Visa Markups</div><div class="kpi-sub">ILR £3,226 vs £310 (Oct ODS)</div></div>
-      <div class="kpi-card"><div class="kpi-num">£55.7B</div><div class="kpi-title">5-Yr Foreign Drain</div><div class="kpi-sub">India £19.4B • Nigeria £6.9B</div></div>
-      <div class="kpi-card amber"><div class="kpi-num">£102.7B</div><div class="kpi-title">HS2 Train Disaster</div><div class="kpi-sub">38.6x costlier/mi than China</div></div>
-      <div class="kpi-card"><div class="kpi-num">369,000</div><div class="kpi-title">Raw Sewage Spills</div><div class="kpi-sub">3.36M hrs • £76.3B water debt</div></div>
-      <div class="kpi-card orange"><div class="kpi-num">4.0M Kids</div><div class="kpi-title">UK Child Poverty</div><div class="kpi-sub">27% of kids • 2.6M food parcels</div></div>
-      <div class="kpi-card"><div class="kpi-num">107,926</div><div class="kpi-title">Record Race Hate</div><div class="kpi-sub">+9% ALL-TIME HIGH • +15% Muslim</div></div>
+      <div class="kpi-card"><div class="kpi-num">£3.06T</div><div class="kpi-title"><span class="pulse-emoji">💣</span> UK Debt (Oct 2026)</div><div class="kpi-sub">95.8% GDP (+£46.9B in 1 mo)</div></div>
+      <div class="kpi-card"><div class="kpi-num">£294.6B</div><div class="kpi-title">🎓 Student Loan Hole</div><div class="kpi-sub">+£20B/yr; 150k owe &gt;£100k</div></div>
+      <div class="kpi-card orange"><div class="kpi-num">+941%</div><div class="kpi-title">💸 ILR / Visa Markups</div><div class="kpi-sub">ILR £3,226 vs £310 (Oct ODS)</div></div>
+      <div class="kpi-card"><div class="kpi-num">83,055</div><div class="kpi-title"><span class="pulse-emoji">⚖️</span> Crown Court Backlog</div><div class="kpi-sub">+116.5% vs 2019 (10 Dec MoJ)</div></div>
+      <div class="kpi-card"><div class="kpi-num">97.8%</div><div class="kpi-title">🔒 Adult Male Prisons</div><div class="kpi-sub">Only 1,909 cells left (7 Dec MoJ)</div></div>
+      <div class="kpi-card amber"><div class="kpi-num">4.0x US</div><div class="kpi-title"><span class="pulse-emoji">⚡</span> World's Costliest Power</div><div class="kpi-sub">25.8p/kWh + 37.7% WWII Taxes</div></div>
+      <div class="kpi-card orange"><div class="kpi-num">2.74M</div><div class="kpi-title">🤒 Too Sick to Work</div><div class="kpi-sub">20.9% inactive + 234+ RAAC</div></div>
+      <div class="kpi-card"><div class="kpi-num">107,926</div><div class="kpi-title"><span class="pulse-emoji">🚨</span> Record Race Hate</div><div class="kpi-sub">+9% ALL-TIME HIGH • +15% Muslim</div></div>
     </div>
 
     <div class="tabs">
       <button class="tab-btn active" data-tab="t-unis">💀 University Death Watch</button>
       <button class="tab-btn" data-tab="t-calc">💸 Multi-Currency Robbery Calculator</button>
+      <button class="tab-btn" data-tab="t-tactics">⚡ Courts, Prisons, Power &amp; Dark Tactics</button>
       <button class="tab-btn" data-tab="t-victims">🌍 Country Victims (£55.7B)</button>
       <button class="tab-btn" data-tab="t-mono">🕸️ 810% Visas &amp; Monopolies</button>
       <button class="tab-btn" data-tab="t-sewage">💩 Sewage, £102B HS2 &amp; Poverty</button>
@@ -205,7 +215,7 @@
       <button class="tab-btn" data-tab="t-lies">🎭 Agent Lie Detector</button>
       <button class="tab-btn" data-tab="t-map">🗺️ UK Misery Map &amp; Collapse Index</button>
       <button class="tab-btn" data-tab="t-fc">📉 10 Horrors &amp; 2030 Forecast</button>
-      <button class="tab-btn" data-tab="t-src">📂 Verify Official Sources &amp; CSVs</button>
+      <button class="tab-btn" data-tab="t-src">📂 17 Raw Files &amp; 30 Verified Links</button>
     </div>
 
     <!-- TAB 1: UNIVERSITIES -->
@@ -263,6 +273,22 @@
           <button id="btn-share-card" class="btn-primary" style="width:100%;">📸 Download Shareable "UK Degree Scam" Verdict Card (PNG)</button>
         </div>
         <div class="box"><h2>Escape Arbitrage: <span>£50,000 Over 5 Years</span></h2><div id="chart-escape" style="height:560px;"></div></div>
+      </div>
+    </div>
+
+    <!-- NEW TAB: COURTS, PRISONS, POWER, SICK WORKFORCE & DARK TACTICS -->
+    <div id="t-tactics" class="tab-panel">
+      <div class="grid-2">
+        <div class="box"><h2>⚖️ Crown Court Backlog Exploded +116.5% <span>(83,055 Cases — 10 Dec 2026 MoJ)</span></h2><div id="chart-courts" style="height:430px;"></div></div>
+        <div class="box"><h2>⚡ World's Costliest Industrial Electricity <span>(25.8p/kWh — 4.0x USA!)</span></h2><div id="chart-power" style="height:430px;"></div></div>
+      </div>
+      <div class="box">
+        <h2>🕸️ 5-Stage Dark-Tactics Extraction Pipeline <span>Used on International Students</span></h2>
+        <div id="dark-tactics-grid" class="card-grid"></div>
+      </div>
+      <div class="box">
+        <h2>🚨 8 Official UK Systemic Collapse Metrics <span>(WWII Taxes, 97.8% Prisons, 2.74M Sick, 12-Hr A&amp;E &amp; 234+ RAAC)</span></h2>
+        <div id="collapse-v3-grid" class="card-grid"></div>
       </div>
     </div>
 
@@ -351,22 +377,22 @@
       <div class="box"><h2>10 Brutal Hidden UK Traps <span>Foreign Students NEVER Hear Before Landing</span></h2><div id="horror-grid" class="card-grid"></div></div>
     </div>
 
-    <!-- TAB 10: VERIFY OFFICIAL SOURCES & RAW DATASETS -->
+    <!-- TAB 11: VERIFY OFFICIAL SOURCES & RAW DATASETS -->
     <div id="t-src" class="tab-panel">
       <div class="box">
-        <h2>11 Authentic Unmodified <span>Raw UK Government Files (`data/raw/`)</span></h2>
-        <p style="color:var(--muted); margin-top:0;">Downloaded directly from <code>gov.uk</code> and <code>ons.gov.uk</code> with SHA-256 checksums — click any raw `.ods`, `.xlsx`, `.csv`, or `.json` file below to inspect the unmodified primary government data.</p>
-        <div class="table-wrap" style="max-height:360px;"><table id="raw-table"></table></div>
+        <h2>17 Authentic Unmodified <span>Raw UK Government Files (<code>data/raw/</code>)</span></h2>
+        <p style="color:var(--muted); margin-top:0;">Downloaded directly from <code>gov.uk</code> and <code>ons.gov.uk</code> with SHA-256 checksums — click any raw <code>.ods</code>, <code>.xlsx</code>, <code>.csv</code>, or <code>.json</code> file below to inspect the unmodified primary government data.</p>
+        <div class="table-wrap" style="max-height:420px;"><table id="raw-table"></table></div>
       </div>
       <div class="box">
-        <h2>Verify Every Single Number: <span>23 Live-Tested Official UK Portals (Zero 404s) + Exact Steps</span></h2>
-        <p style="color:var(--muted); margin-top:0;">We don't hate the UK — we just refuse to hide official UK data. Every single link below returned HTTP 200 on live verification.</p>
+        <h2>Verify Every Single Number: <span>30 Live-Tested Official UK Portals (Zero 404s) + Exact Steps</span></h2>
+        <p style="color:var(--muted); margin-top:0;">Numbers Don't Lie — we don't hate the UK, we just refuse to hide official UK government data. Every single URL below returned HTTP 200 on live verification.</p>
         <div class="table-wrap" style="max-height:560px;"><table id="src-table"></table></div>
       </div>
     </div>
 
     <div class="footer">
-      AUTHOR: <a href="https://github.com/sandeeprai-ai" style="color:#FF1E38;text-decoration:none;font-weight:700">Sandeep Rai (@sandeeprai-ai)</a> • WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA • Zero Positive Spin
+      AUTHOR: <a href="https://github.com/sandeeprai-ai" style="color:#FF1E38;text-decoration:none;font-weight:700">Sandeep Rai (@sandeeprai-ai)</a> • NUMBERS DON'T LIE • WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA • Zero Positive Spin
     </div>
   </div>
 
@@ -537,6 +563,40 @@
       textposition: "outside",
       marker: { color: esc.map(e => e.category.includes("UK") ? "#FF1E38" : (e.net_5yr_gain_or_loss_gbp < 0 ? "#FFB020" : "#38BDF8")) },
     }], { ...DARK_LAYOUT, xaxis: { ...DARK_LAYOUT.xaxis, range: [-72000, 44000], title: "5-Year Net Wealth Change on £50,000 (£ GBP)" }, margin: { l: 255, r: 30, t: 16, b: 44 } }, { responsive: true });
+
+    // NEW TAB: Courts, Prisons, Power, Sick Workforce & Dark Tactics
+    const jc = D.justice_courts_prisons || [];
+    Plotly.react("chart-courts", [
+      { type: "bar", name: "Total Crown Court Open Cases", x: jc.map(r => r.period), y: jc.map(r => r.crown_court_open_cases / 1000), marker: { color: jc.map((_, i) => i >= 6 ? "#FF1E38" : (i >= 4 ? "#FF5722" : "#FFB020")) }, text: jc.map(r => `${(r.crown_court_open_cases / 1000).toFixed(1)}k`), textposition: "outside" },
+      { type: "scatter", mode: "lines+markers", name: "Open Trials Waiting (70,006 in Q3 2026)", x: jc.map(r => r.period), y: jc.map(r => r.crown_court_open_trials / 1000), line: { color: "#F4F6FA", width: 3 } },
+    ], { ...DARK_LAYOUT, margin: { l: 55, r: 20, t: 24, b: 44 }, yaxis: { ...DARK_LAYOUT.yaxis, range: [0, 98], title: "Open Crown Court Cases (Thousands)" }, legend: { orientation: "h", y: 1.10 } }, { responsive: true });
+
+    const pwrCountries = ["USA", "China", "Spain", "France", "IEA Median", "Germany", "UNITED KINGDOM"];
+    const pwrVals = [6.5, 7.4, 10.5, 11.2, 12.1, 15.0, 25.8];
+    Plotly.react("chart-power", [{
+      type: "bar", orientation: "h", y: pwrCountries, x: pwrVals,
+      text: pwrVals.map((p, i) => i === pwrVals.length - 1 ? `${p}p/kWh (#1 WORST — 4.0x USA!)` : `${p}p/kWh (${(25.8/p).toFixed(1)}x cheaper)`),
+      textposition: "outside",
+      marker: { color: pwrCountries.map(c => c === "UNITED KINGDOM" ? "#FF1E38" : "#475569") },
+    }], { ...DARK_LAYOUT, xaxis: { ...DARK_LAYOUT.xaxis, range: [0, 44], title: "Industrial Electricity Price (p/kWh — DESNZ / IEA)" }, margin: { l: 135, r: 24, t: 16, b: 44 } }, { responsive: true });
+
+    document.getElementById("dark-tactics-grid").innerHTML = (D.dark_tactics || []).map(t => `
+      <div class="horror-card">
+        <div class="tag">STAGE ${t.stage} • ${t.extraction_metric}</div>
+        <h4>${t.tactic_name}</h4>
+        <p>${t.how_the_trap_works}</p>
+        <div style="margin-top:8px;"><a class="src-link" href="${t.official_url}" target="_blank" rel="noopener">Verify Official Source ↗</a></div>
+      </div>
+    `).join("");
+
+    document.getElementById("collapse-v3-grid").innerHTML = (D.tax_energy_sick_ae_raac || []).map(x => `
+      <div class="horror-card">
+        <div class="tag">${x.pillar} • ${x.metric_val} ${x.unit_label}</div>
+        <h4>${x.indicator}</h4>
+        <p>${x.brutal_reality}</p>
+        <div style="margin-top:8px;"><a class="src-link" href="${x.official_url}" target="_blank" rel="noopener">Verify Official Portal ↗</a></div>
+      </div>
+    `).join("");
 
     // TAB 3: Country Victims
     const cv = [...D.country_victims].sort((a, b) => a.cum_5yr_gbp_bn_drained - b.cum_5yr_gbp_bn_drained);

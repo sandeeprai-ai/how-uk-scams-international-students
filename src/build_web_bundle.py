@@ -57,6 +57,9 @@ def build_web_bundle() -> tuple[Path, Path]:
         "collapse_index_summary": json.loads((REPORTS_DIR / "collapse_index_summary.json").read_text()),
         "official_sources": pd.read_csv(DATA_DIR / "uk_official_sources_catalog.csv").to_dict(orient="records"),
         "raw_provenance": json.loads((ROOT_DIR / "data" / "raw" / "provenance.json").read_text()),
+        "justice_courts_prisons": pd.read_csv(DATA_DIR / "uk_justice_courts_prisons.csv").to_dict(orient="records"),
+        "tax_energy_sick_ae_raac": pd.read_csv(DATA_DIR / "uk_tax_energy_sick_ae_raac.csv").to_dict(orient="records"),
+        "dark_tactics": pd.read_csv(DATA_DIR / "uk_dark_tactics_funnel.csv").to_dict(orient="records"),
     }
 
     json_path = DOCS_DIR / "data.json"

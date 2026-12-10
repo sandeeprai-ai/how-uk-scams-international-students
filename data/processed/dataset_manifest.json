@@ -197,13 +197,44 @@
     ]
   },
   "uk_official_sources_catalog.csv": {
-    "rows": 23,
+    "rows": 30,
     "columns": [
       "claim_or_metric",
       "official_agency",
       "official_url",
       "repo_dataset_path",
       "how_to_verify"
+    ]
+  },
+  "uk_justice_courts_prisons.csv": {
+    "rows": 8,
+    "columns": [
+      "period",
+      "crown_court_open_cases",
+      "crown_court_open_trials",
+      "male_prison_occupancy_pct",
+      "note"
+    ]
+  },
+  "uk_tax_energy_sick_ae_raac.csv": {
+    "rows": 8,
+    "columns": [
+      "indicator",
+      "pillar",
+      "metric_val",
+      "unit_label",
+      "brutal_reality",
+      "official_url"
+    ]
+  },
+  "uk_dark_tactics_funnel.csv": {
+    "rows": 5,
+    "columns": [
+      "stage",
+      "tactic_name",
+      "extraction_metric",
+      "how_the_trap_works",
+      "official_url"
     ]
   }
 }

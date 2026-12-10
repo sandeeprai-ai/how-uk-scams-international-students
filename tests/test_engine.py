@@ -1,13 +1,15 @@
 """
-Automated V2 Verification & Editorial Guardrail Test Suite (15 Tests).
+Automated Verification & Editorial Guardrail Test Suite — Numbers Don't Lie (16 Tests).
 
 Validates:
-  - Data integrity across all 15 forensic CSV datasets (zero NaNs)
+  - Data integrity across all 18 forensic CSV datasets (zero NaNs)
+  - All 17 authentic raw official UK government files in data/raw/ with exact byte sizes
   - All 8 ML, SHAP, PCA/K-Means, IsolationForest, Monte Carlo & Forecasting engines
-  - All 16 dark-mode PNG charts + animated color-changing truth banner + circular avatars
-  - Official source URL catalog (22 verified HTTPS portals + valid repo dataset links)
+  - All 20 dark-mode PNG charts + 3 live animated SVGs + solo author Sandeep Rai assets
+  - Official source URL catalog (30 verified HTTPS portals + valid repo dataset links)
   - Zero-backend GitHub Pages bundle (docs/data.json + docs/data.js + docs/index.html)
-  - Hard editorial rule: ZERO pro-UK PR fluff anywhere
+  - Truth banner placed at the very top of README.md
+  - Hard editorial rules: ZERO pro-UK PR fluff & ZERO banned legacy phrases anywhere
 """
 
 from __future__ import annotations
@@ -23,7 +25,7 @@ ASSETS_DIR = ROOT / "assets"
 DOCS_DIR = ROOT / "docs"
 
 
-def test_all_fifteen_processed_datasets_exist_and_clean():
+def test_all_eighteen_processed_datasets_exist_and_clean():
     expected = [
         "uk_universities_forensic.csv",
         "uk_macro_doom_timeseries.csv",
@@ -40,12 +42,15 @@ def test_all_fifteen_processed_datasets_exist_and_clean():
         "uk_agent_lie_detector.csv",
         "uk_misery_map_geo.csv",
         "uk_official_sources_catalog.csv",
+        "uk_justice_courts_prisons.csv",
+        "uk_tax_energy_sick_ae_raac.csv",
+        "uk_dark_tactics_funnel.csv",
     ]
     for fname in expected:
         p = DATA_DIR / fname
         assert p.exists(), f"Missing dataset: {fname}"
         df = pd.read_csv(p)
-        assert len(df) >= 6, f"Dataset too small: {fname}"
+        assert len(df) >= 5, f"Dataset too small: {fname}"
         assert df.isna().sum().sum() == 0, f"NaN found in {fname}"
 
 
@@ -83,7 +88,7 @@ def test_student_robbery_all_uk_archetypes_bleed_red():
     assert metrics["sp500_vs_post92_london_5yr_gap_gbp"] >= 70_000
 
 
-def test_home_office_810pct_visa_markup_and_monopolies():
+def test_home_office_visa_markup_and_monopolies():
     visa = pd.read_csv(DATA_DIR / "uk_visa_monopoly_markups.csv")
     grad = visa[visa["visa_product"].str.contains("Graduate")].iloc[0]
     ilr = visa[visa["visa_product"].str.contains("Indefinite")].iloc[0]
@@ -128,31 +133,46 @@ def test_country_victim_drain_sewage_and_hs2_engine():
     assert bd["total_annual_raw_sewage_spills"] >= 300_000
 
 
-def test_official_sources_catalog_valid_links_and_files():
+def test_justice_courts_prisons_and_dark_tactics_verified():
+    jc = pd.read_csv(DATA_DIR / "uk_justice_courts_prisons.csv")
+    latest = jc.iloc[-1]
+    assert int(latest["crown_court_open_cases"]) == 83055
+    assert int(latest["crown_court_open_trials"]) == 70006
+    assert float(latest["male_prison_occupancy_pct"]) >= 97.0
+
+    dt = pd.read_csv(DATA_DIR / "uk_dark_tactics_funnel.csv")
+    assert len(dt) == 5
+    assert dt["official_url"].str.startswith("https://").all()
+
+
+def test_official_sources_catalog_and_seventeen_raw_files():
     src = pd.read_csv(DATA_DIR / "uk_official_sources_catalog.csv")
-    assert len(src) >= 20
+    assert len(src) >= 29
     assert src["official_url"].str.startswith("https://").all()
     for rel_path in src["repo_dataset_path"]:
         assert (ROOT / rel_path).exists(), f"Broken repo dataset link in sources catalog: {rel_path}"
+
     raw_prov = json.loads((ROOT / "data" / "raw" / "provenance.json").read_text())
-    assert len(raw_prov) >= 10
+    assert len(raw_prov) == 17, f"Expected 17 raw official files, got {len(raw_prov)}"
     for item in raw_prov:
         p = ROOT / "data" / "raw" / item["filename"]
         assert p.exists() and p.stat().st_size == item["bytes"], f"Missing or corrupted raw file: {item['filename']}"
 
 
-def test_all_sixteen_charts_and_svg_banners_rendered():
+def test_all_twenty_charts_and_three_animated_svgs_rendered():
     charts = sorted(ASSETS_DIR.glob("[0-9][0-9]_*.png"))
-    assert len(charts) == 16, f"Expected 16 forensic PNG charts, got {len(charts)}"
+    assert len(charts) == 20, f"Expected 20 forensic PNG charts, got {len(charts)}"
     for c in charts:
         assert c.stat().st_size > 150_000, f"Chart {c.name} looks unexpectedly small"
-    assert (ASSETS_DIR / "truth_banner.svg").exists()
-    assert "<animate" in (ASSETS_DIR / "truth_banner.svg").read_text()
+    for svg_name in ["truth_banner.svg", "live_bleed_ticker.svg", "dark_tactics_pulse.svg"]:
+        svg = ASSETS_DIR / svg_name
+        assert svg.exists(), f"Missing animated SVG: {svg_name}"
+        assert "<animate" in svg.read_text(), f"SVG missing live animation: {svg_name}"
     assert (ASSETS_DIR / "avatars" / "sandeep.png").exists()
     assert (ASSETS_DIR / "avatars" / "name_sandeep.svg").exists()
 
 
-def test_web_dashboard_bundle_complete_v2():
+def test_web_dashboard_bundle_complete():
     assert (DOCS_DIR / "index.html").exists()
     assert (DOCS_DIR / "data.js").exists()
     bundle = json.loads((DOCS_DIR / "data.json").read_text())
@@ -162,19 +182,29 @@ def test_web_dashboard_bundle_complete_v2():
         "hidden_horrors", "forecast_2030", "live_bleed_rates",
         "country_victims", "sewage_water", "hs2_global", "poverty_exodus",
         "lie_detector", "misery_map", "collapse_index", "official_sources",
+        "raw_provenance", "justice_courts_prisons", "tax_energy_sick_ae_raac", "dark_tactics",
     ]:
-        assert key in bundle, f"Missing V2 key in docs/data.json: {key}"
+        assert key in bundle, f"Missing key in docs/data.json: {key}"
 
 
-def test_truth_banner_and_color_cycling_present():
-    assert "WE DON'T HATE THE UK" in (ROOT / "docs" / "index.html").read_text()
-    assert "setInterval(cycleBannerColor, 1000)" in (ROOT / "docs" / "index.html").read_text()
-    assert "assets/truth_banner.svg" in (ROOT / "README.md").read_text()
+def test_truth_banner_at_very_top_and_color_cycling_present():
+    readme_text = (ROOT / "README.md").read_text()
+    banner_pos = readme_text.find("assets/truth_banner.svg")
+    title_pos = readme_text.find("# 🚨 How the UK Scams")
+    assert 0 <= banner_pos < title_pos, "Truth banner MUST appear at the very top of README.md ABOVE the title!"
+    assert "WE DON'T HATE THE UK" in (DOCS_DIR / "index.html").read_text()
+    assert "setInterval(cycleBannerColor, 1000)" in (DOCS_DIR / "index.html").read_text()
     assert "WE DON'T HATE THE UK" in (ROOT / "app.py").read_text()
 
 
-def test_hard_editorial_rule_zero_positive_spin():
-    """Enforce the user's hard rule: zero positive pro-UK PR phrases anywhere."""
+def test_solo_author_no_stale_coauthor():
+    for path in [ROOT / "README.md", DOCS_DIR / "index.html", ROOT / "app.py", ROOT / "DATA_SOURCES.md"]:
+        text = path.read_text().lower()
+        assert "pritha" not in text, f"Stale co-author reference found in {path.name}"
+
+
+def test_hard_editorial_rule_zero_positive_spin_and_no_banned_labels():
+    """Enforce zero pro-UK PR fluff and zero 'maximum carnage' phrasing anywhere."""
     banned_phrases = [
         "world-class education",
         "silver lining",
@@ -182,8 +212,15 @@ def test_hard_editorial_rule_zero_positive_spin():
         "best place to study",
         "great value for money",
         "booming uk economy",
+        "maximum carnage",
     ]
-    for path in [ROOT / "README.md", DOCS_DIR / "index.html", ROOT / "app.py"]:
+    for path in [
+        ROOT / "README.md",
+        ROOT / "DATA_SOURCES.md",
+        DOCS_DIR / "index.html",
+        ROOT / "app.py",
+        ROOT / "src" / "run_all.py",
+    ]:
         text = path.read_text().lower()
         for phrase in banned_phrases:
-            assert phrase not in text, f"Banned positive PR phrase '{phrase}' found in {path.name}!"
+            assert phrase not in text, f"Banned phrase '{phrase}' found in {path.name}!"

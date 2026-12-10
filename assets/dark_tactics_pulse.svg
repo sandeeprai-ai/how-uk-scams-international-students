@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="190" viewBox="0 0 1100 190">
+  <rect x="2" y="2" width="1096" height="186" rx="12" fill="#07080B" stroke="#36141E" stroke-width="2"/>
+  <text x="550" y="30" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="900" fill="#FF1E38" letter-spacing="0.6">
+    HOW THE DARK-TACTICS EXTRACTION PIPELINE DRAINS FOREIGN STUDENTS DRY (5-STAGE TRAP)
+    <animate attributeName="fill" values="#FF1E38;#FF5722;#FFB020;#FF1E38" dur="4s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Connector rails -->
+  <line x1="205" y1="108" x2="235" y2="108" stroke="#FF1E38" stroke-width="3"/>
+  <line x1="425" y1="108" x2="455" y2="108" stroke="#FF5722" stroke-width="3"/>
+  <line x1="645" y1="108" x2="675" y2="108" stroke="#FFB020" stroke-width="3"/>
+  <line x1="865" y1="108" x2="895" y2="108" stroke="#FF1E38" stroke-width="3"/>
+
+  <!-- Animated cash-extraction pulse dots moving across arrows -->
+  <circle cx="205" cy="108" r="4.5" fill="#FFF"><animate attributeName="cx" values="205;235" dur="1s" repeatCount="indefinite"/></circle>
+  <circle cx="425" cy="108" r="4.5" fill="#FFF"><animate attributeName="cx" values="425;455" dur="1s" repeatCount="indefinite"/></circle>
+  <circle cx="645" cy="108" r="4.5" fill="#FFF"><animate attributeName="cx" values="645;675" dur="1s" repeatCount="indefinite"/></circle>
+  <circle cx="865" cy="108" r="4.5" fill="#FFF"><animate attributeName="cx" values="865;895" dur="1s" repeatCount="indefinite"/></circle>
+
+  <!-- Stage 1 -->
+  <rect x="20" y="52" width="185" height="115" rx="8" fill="#121620" stroke="#FFB020" stroke-width="2"/>
+  <text x="112" y="75" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#FFB020">STAGE 1 • BAIT</text>
+  <text x="112" y="98" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="900" fill="#F4F6FA">£500M Agent Cartel</text>
+  <text x="112" y="120" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" fill="#9BA4B5">10-30% secret bounty</text>
+  <text x="112" y="138" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" fill="#9BA4B5">77pp fake-job lie gap</text>
+  <text x="112" y="156" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#FFB020">Greenwich: £28.7M/yr</text>
+
+  <!-- Stage 2 -->
+  <rect x="240" y="52" width="185" height="115" rx="8" fill="#121620" stroke="#FF5722" stroke-width="2"/>
+  <text x="332" y="75" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#FF5722">STAGE 2 • LOCK-IN</text>
+  <text x="332" y="98" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="900" fill="#F4F6FA">Upfront Cash Drain</text>
+  <text x="332" y="120" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" fill="#9BA4B5">£18k-£38k Tuition + IHS</text>
+  <text x="332" y="138" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" fill="#9BA4B5">6-12mo CASH rent wire</text>
+  <text x="332" y="156" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#FF5722">£4.3k–£16.5k on arrival</text>
+
+  <!-- Stage 3 -->
+  <rect x="460" y="52" width="185" height="115" rx="8" fill="#121620" stroke="#FF5722" stroke-width="2"/>
+  <text x="552" y="75" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#FF5722">STAGE 3 • SQUEEZE</text>
+  <text x="552" y="98" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="900" fill="#F4F6FA">20-Hr Poverty Cap</text>
+  <text x="552" y="120" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" fill="#9BA4B5">~£980/mo legal pay max</text>
+  <text x="552" y="138" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" fill="#9BA4B5">vs £1.4k-£2k city costs</text>
+  <text x="552" y="156" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#FFB020">4x US power bills</text>
+
+  <!-- Stage 4 -->
+  <rect x="680" y="52" width="185" height="115" rx="8" fill="#121620" stroke="#FF1E38" stroke-width="2"/>
+  <text x="772" y="75" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#FF1E38">STAGE 4 • SHAKEDOWN</text>
+  <text x="772" y="98" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="900" fill="#F4F6FA">£3,007 Grad Visa</text>
+  <text x="772" y="120" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" fill="#9BA4B5">£937 fee vs £110 cost</text>
+  <text x="772" y="138" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" fill="#9BA4B5">+ £2,070 IHS for 7.4M</text>
+  <text x="772" y="156" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#FF1E38">+752% / +941% ILR</text>
+
+  <!-- Stage 5 -->
+  <rect x="900" y="52" width="180" height="115" rx="8" fill="#29050D" stroke="#FF1E38" stroke-width="2.5">
+    <animate attributeName="stroke" values="#FF1E38;#FFB020;#FF1E38" dur="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="990" y="75" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="900" fill="#FF1E38">STAGE 5 • WIPEOUT</text>
+  <text x="990" y="98" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="900" fill="#FFF">140:1 Wall &amp; Exit</text>
+  <text x="990" y="120" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" fill="#E2E8F0">Only 1.8% firms sponsor</text>
+  <text x="990" y="138" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="10.5" fill="#E2E8F0">88% forced out broke</text>
+  <text x="990" y="156" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#FF1E38">-£46k to -£79k LOSS</text>
+</svg>

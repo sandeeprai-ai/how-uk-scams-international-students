@@ -7,7 +7,7 @@
     "what_it_proves": "Official Home Office Fee vs Unit Processing Cost spreadsheet (8 Oct 2026) proving 210%-810% visa profit markups.",
     "bytes": 20883,
     "sha256": "99bccd3f572d672bc9308f4ad220a71695299d9b80513bbc611b44b9328397fd",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   },
   {
@@ -18,7 +18,7 @@
     "what_it_proves": "Official England student loan balance Excel workbook (\u00a3294.6B total debt mountain & \u00a3100k+ borrower bands).",
     "bytes": 345455,
     "sha256": "9e1e524997974aa3251bc138f07d97437cb551d7b3a1c944cad0be2bdd863dd1",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   },
   {
@@ -29,7 +29,7 @@
     "what_it_proves": "Official England & Wales YE March 2026 Hate Crime data tables (146,825 total / 107,926 record race hate crimes).",
     "bytes": 42275,
     "sha256": "4f20854edb63ed79bf9da29c0b3d97391d233e168d2f87c3708e796c67736116",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   },
   {
@@ -40,7 +40,7 @@
     "what_it_proves": "Official Home Office Sponsorship Transparency tables (July-September 2026) tracking sponsor licensing & compliance.",
     "bytes": 59714,
     "sha256": "ec46adfcaf43ed4a7209e8fdd1e5a184d54ea43c31c45dff72b81c2e451a7b65",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   },
   {
@@ -51,7 +51,7 @@
     "what_it_proves": "Official MHCLG Rough Sleeping management information tables (October 2026).",
     "bytes": 56545,
     "sha256": "cc3c7b68f3385625f5444a17d009e8a77658734bb7dbace129babad237e2a2b0",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   },
   {
@@ -62,7 +62,7 @@
     "what_it_proves": "Official ONS Public Sector Net Debt ex. public sector banks (\u00a3 Billions, series HF6W) showing UK crossing \u00a33 Trillion.",
     "bytes": 15410,
     "sha256": "99a80a3d39e4c0c1af99d8e8f89a8d3af731b5935332fa779e9ce3b823e6cd22",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   },
   {
@@ -73,7 +73,7 @@
     "what_it_proves": "Official ONS Public Sector Net Debt (% of GDP, series HF6X) showing ~94%-95% debt-to-GDP ratio.",
     "bytes": 11437,
     "sha256": "5fceddde01a12d6f5d86b55ecb91415d085598d42b397d154f9e03502eafe6e2",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   },
   {
@@ -84,7 +84,7 @@
     "what_it_proves": "Official ONS Consumer Price Inflation annual rate CSV eroding frozen domestic university tuition & real UK wages.",
     "bytes": 10824,
     "sha256": "4ffe4b42bb060a8138d1c55fc1442343ca77aa687e4428415545bc297a15ec6f",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   },
   {
@@ -95,7 +95,7 @@
     "what_it_proves": "Official GOV.UK announcement confirming BNU's international student sponsor licence revocation on Dec 3, 2026.",
     "bytes": 15870,
     "sha256": "14c7b4e187a05a6a3376245f4c189dd725a6fe7b6a6901ffb0c2bd31cd37b9cc",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   },
   {
@@ -106,7 +106,7 @@
     "what_it_proves": "Official DfT HS2 6-Monthly Report to Parliament (May 2026) documenting the \u00a387.7B-\u00a3102.7B cost blowout & delays.",
     "bytes": 63035,
     "sha256": "7e93f3b3df0d032445cd480ebc02afc3ecc7c81c938d07fe88fcd25d1dd831a3",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   },
   {
@@ -117,7 +117,73 @@
     "what_it_proves": "Official Environment Agency storm overflow monitoring release documenting hundreds of thousands of raw sewage spills.",
     "bytes": 20013,
     "sha256": "bb56d10c16685b8f230d24ea9820853f1113dfd90bda7c6ffc45ec435dc93dd5",
-    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "moj_criminal_courts_q3_2026_tables.ods",
+    "agency": "Ministry of Justice (GOV.UK \u2014 Published 10 Dec 2026)",
+    "source_page": "https://www.gov.uk/government/statistics/criminal-court-statistics-quarterly-july-to-september-2026",
+    "download_url": "https://assets.publishing.service.gov.uk/media/6b1939909155be4b7811ec2e/ccsq_publication_tables_2026_Q3.ods",
+    "what_it_proves": "Official Q3 2026 Criminal Court Statistics ODS documenting the historic Crown Court open-case backlog.",
+    "bytes": 383691,
+    "sha256": "035c5d05d3760b8afed2fed4a008c56df4c72e0ffa1666b607649fbff5d65f6a",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "moj_prison_population_weekly_7dec2026.ods",
+    "agency": "Ministry of Justice (GOV.UK \u2014 7 Dec 2026)",
+    "source_page": "https://www.gov.uk/government/publications/prison-population-weekly-estate-figures-2026",
+    "download_url": "https://assets.publishing.service.gov.uk/media/6b1689f2b9dd7b9767123fee/prison-pop-7-dec-2026.ods",
+    "what_it_proves": "Official 7 Dec 2026 weekly prison estate bulletin proving extreme overcrowding near 99% usable capacity.",
+    "bytes": 9706,
+    "sha256": "14ca7dbcc1eb6e098f729f15df40272518fc594e54b55b1061f5e4d477c00fae",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "ons_long_term_sick_lf69.csv",
+    "agency": "Office for National Statistics (ONS)",
+    "source_page": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity",
+    "download_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/lf69/lms",
+    "what_it_proves": "Official ONS LF69 CSV proving ~2.7 million working-age Britons are out of the workforce due to long-term sickness.",
+    "bytes": 10177,
+    "sha256": "64c0030bf8562381bc052568e7194060a19c2085408de25c0ede73003953f535",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "ons_economic_inactivity_rate_lf2s.csv",
+    "agency": "Office for National Statistics (ONS)",
+    "source_page": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity",
+    "download_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/lf2s/lms",
+    "what_it_proves": "Official ONS LF2S CSV proving ~20.8%-20.9% (over 1 in 5) of working-age Britons are economically inactive.",
+    "bytes": 16780,
+    "sha256": "9cddde00f0fe1a5fb998a406c4fb35a384d30beaca542d2693fd838e61c6a85e",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "dfe_raac_crumbling_schools.xlsx",
+    "agency": "Department for Education (GOV.UK)",
+    "source_page": "https://www.gov.uk/government/publications/reinforced-autoclaved-aerated-concrete-raac-management-information",
+    "download_url": "https://assets.publishing.service.gov.uk/media/65c4903a3f634b001242c696/Confirmed_raac_with_removal_routes.xlsx",
+    "what_it_proves": "Official DfE workbook listing 230+ British schools & colleges built with collapsing RAAC concrete.",
+    "bytes": 96506,
+    "sha256": "842b21e358835d84491009ac18b8e6998a5b1de9a8a009b0aa15b7b8d250e71e",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "govuk_desnz_energy_prices_sep2026.json",
+    "agency": "Dept for Energy Security & Net Zero (GOV.UK)",
+    "source_page": "https://www.gov.uk/government/statistics/quarterly-energy-prices-september-2026",
+    "download_url": "https://www.gov.uk/api/content/government/statistics/quarterly-energy-prices-september-2026",
+    "what_it_proves": "Official DESNZ September 2026 Quarterly Energy Prices release confirming UK electricity among the costliest in the developed world.",
+    "bytes": 14558,
+    "sha256": "1b2495c913d2bfdcce939f3ce8a9394247e9f20d431fc6616988f22684e03a5b",
+    "fetched_utc": "2026-12-10 19:02:50 UTC",
     "http_status": 200
   }
 ]

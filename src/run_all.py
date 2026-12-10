@@ -1,10 +1,10 @@
 """
-Master One-Command V2 Pipeline Runner.
+Master One-Command Pipeline Runner — Numbers Don't Lie Edition.
 
 Executes end-to-end:
-  1. 15 verified UK collapse & official-source datasets
+  1. 18 verified UK collapse, dark-tactics & official-source datasets
   2. All 8 ML, SHAP, PCA/K-Means, IsolationForest, Monte Carlo & 2030 Forecasting models
-  3. 16 pitch-black & blood-red forensic PNG charts
+  3. 20 pitch-black & blood-red forensic PNG charts
   4. Zero-backend web dashboard data bundle (docs/data.json + docs/data.js)
 """
 
@@ -24,9 +24,9 @@ from src.build_web_bundle import build_web_bundle
 
 
 def run_everything() -> None:
-    print("=" * 74)
-    print("HOW THE UK SCAMS & EXPLOITS INTERNATIONAL STUDENTS — FULL V2 AI PIPELINE")
-    print("=" * 74)
+    print("=" * 76)
+    print("NUMBERS DON'T LIE — UK INTERNATIONAL STUDENT SCAM & COLLAPSE AI PIPELINE")
+    print("=" * 76)
 
     run_data_pipeline()
     m1 = run_insolvency_model()
@@ -58,8 +58,8 @@ def run_everything() -> None:
 
     j_path, js_path = build_web_bundle()
     print(f"[WEB] Exported {j_path.name} + {js_path.name} for docs/index.html")
-    print("=" * 74)
-    print("V2 PIPELINE COMPLETE — ZERO ERRORS.")
+    print("=" * 76)
+    print("PIPELINE COMPLETE — NUMBERS DON'T LIE — ZERO ERRORS.")
 
 
 if __name__ == "__main__":

@@ -1,22 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="108" viewBox="0 0 1100 108">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="122" viewBox="0 0 1100 122">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1A040A"/>
-      <stop offset="50%" stop-color="#0D1117"/>
-      <stop offset="100%" stop-color="#1A040A"/>
+      <stop offset="0%" stop-color="#1E040B"/>
+      <stop offset="50%" stop-color="#0C1017"/>
+      <stop offset="100%" stop-color="#1E040B"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="1096" height="104" rx="12" fill="url(#bgGrad)" stroke="#FF1E38" stroke-width="2.5">
+  <rect x="4" y="4" width="1092" height="114" rx="14" fill="url(#bgGrad)" stroke="#FF1E38" stroke-width="3">
     <animate attributeName="stroke" values="#FF1E38;#FF5722;#FFB020;#38BDF8;#FF006E;#F4F6FA;#FF1E38" dur="6s" repeatCount="indefinite"/>
   </rect>
-  <text x="550" y="44" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="0.6" fill="#FF1E38">
+  <!-- Pulsing left & right live alarm beacons -->
+  <circle cx="38" cy="36" r="8" fill="#FF1E38">
+    <animate attributeName="r" values="6;10;6" dur="1s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.35;1" dur="1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1062" cy="36" r="8" fill="#FF1E38">
+    <animate attributeName="r" values="6;10;6" dur="1s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.35;1" dur="1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="550" y="42" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20.2" font-weight="900" letter-spacing="0.35" fill="#FF1E38">
     WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA.
     <animate attributeName="fill" values="#FF1E38;#FF5722;#FFB020;#38BDF8;#FF006E;#F4F6FA;#FF1E38" dur="6s" repeatCount="indefinite"/>
   </text>
-  <text x="550" y="74" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#E2E8F0">
-    NO PROPAGANDA. NO COVER-UPS. EVERY SINGLE NUMBER HAS ITS DIRECT OFFICIAL SOURCE LINK + DOWNLOADABLE CSV DATASET BELOW.
+  <text x="550" y="74" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" font-weight="800" fill="#F1F5F9">
+    NUMBERS DON'T LIE • NO PROPAGANDA • EVERY CLAIM LINKS DIRECTLY TO ITS OFFICIAL REPORT + RAW FILE
   </text>
-  <text x="550" y="95" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#9BA4B5">
-    Verified Against: GOV.UK Home Office • Office for Students (OfS) • National Audit Office (NAO) • HESA • ONS • SLC • NHS England • Ofwat • Environment Agency • DWP • FOI
+  <text x="550" y="100" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.2" font-weight="600" fill="#9BA4B5">
+    17 Raw Official Files in data/raw/ • 30 Verified HTTP-200 Links • ONS • Home Office • MoJ • OfS • NAO • NHS • DESNZ • DfE • DWP
   </text>
 </svg>

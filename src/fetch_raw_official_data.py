@@ -96,6 +96,48 @@ RAW_SOURCES = [
         "download_url": "https://www.gov.uk/api/content/government/news/fewer-and-shorter-storm-overflow-spills-in-2025-new-monitoring-data-shows",
         "what_it_proves": "Official Environment Agency storm overflow monitoring release documenting hundreds of thousands of raw sewage spills.",
     },
+    {
+        "filename": "moj_criminal_courts_q3_2026_tables.ods",
+        "agency": "Ministry of Justice (GOV.UK — Published 10 Dec 2026)",
+        "source_page": "https://www.gov.uk/government/statistics/criminal-court-statistics-quarterly-july-to-september-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6b1939909155be4b7811ec2e/ccsq_publication_tables_2026_Q3.ods",
+        "what_it_proves": "Official Q3 2026 Criminal Court Statistics ODS documenting the historic Crown Court open-case backlog.",
+    },
+    {
+        "filename": "moj_prison_population_weekly_7dec2026.ods",
+        "agency": "Ministry of Justice (GOV.UK — 7 Dec 2026)",
+        "source_page": "https://www.gov.uk/government/publications/prison-population-weekly-estate-figures-2026",
+        "download_url": "https://assets.publishing.service.gov.uk/media/6b1689f2b9dd7b9767123fee/prison-pop-7-dec-2026.ods",
+        "what_it_proves": "Official 7 Dec 2026 weekly prison estate bulletin proving extreme overcrowding near 99% usable capacity.",
+    },
+    {
+        "filename": "ons_long_term_sick_lf69.csv",
+        "agency": "Office for National Statistics (ONS)",
+        "source_page": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity",
+        "download_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/lf69/lms",
+        "what_it_proves": "Official ONS LF69 CSV proving ~2.7 million working-age Britons are out of the workforce due to long-term sickness.",
+    },
+    {
+        "filename": "ons_economic_inactivity_rate_lf2s.csv",
+        "agency": "Office for National Statistics (ONS)",
+        "source_page": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity",
+        "download_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/lf2s/lms",
+        "what_it_proves": "Official ONS LF2S CSV proving ~20.8%-20.9% (over 1 in 5) of working-age Britons are economically inactive.",
+    },
+    {
+        "filename": "dfe_raac_crumbling_schools.xlsx",
+        "agency": "Department for Education (GOV.UK)",
+        "source_page": "https://www.gov.uk/government/publications/reinforced-autoclaved-aerated-concrete-raac-management-information",
+        "download_url": "https://assets.publishing.service.gov.uk/media/65c4903a3f634b001242c696/Confirmed_raac_with_removal_routes.xlsx",
+        "what_it_proves": "Official DfE workbook listing 230+ British schools & colleges built with collapsing RAAC concrete.",
+    },
+    {
+        "filename": "govuk_desnz_energy_prices_sep2026.json",
+        "agency": "Dept for Energy Security & Net Zero (GOV.UK)",
+        "source_page": "https://www.gov.uk/government/statistics/quarterly-energy-prices-september-2026",
+        "download_url": "https://www.gov.uk/api/content/government/statistics/quarterly-energy-prices-september-2026",
+        "what_it_proves": "Official DESNZ September 2026 Quarterly Energy Prices release confirming UK electricity among the costliest in the developed world.",
+    },
 ]
 
 
@@ -153,5 +195,5 @@ def fetch_raw_official_data() -> list[dict]:
 
 
 if __name__ == "__main__":
-    print("[RAW FETCHER] Downloading 11 authentic official UK government files into data/raw/...")
+    print(f"[RAW FETCHER] Downloading {len(RAW_SOURCES)} authentic official UK government files into data/raw/...")
     fetch_raw_official_data()
