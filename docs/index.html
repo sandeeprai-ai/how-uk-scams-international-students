@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How the UK Scams &amp; Exploits International Students | V2 Forensic Terminal</title>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="./data.js"></script>
+  <style>
+    :root {
+      --bg: #07080B;
+      --panel: #0E1117;
+      --panel-2: #131822;
+      --border: #232B3A;
+      --crimson: #FF1E38;
+      --orange: #FF5722;
+      --amber: #FFB020;
+      --steel: #38BDF8;
+      --text: #F4F6FA;
+      --muted: #9BA4B5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .ticker-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #140408;
+      border-bottom: 1px solid var(--crimson);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 10px;
+      padding: 8px 14px;
+      font-family: "SF Mono", "Menlo", monospace;
+      font-size: 0.80rem;
+    }
+    .ticker-item strong { color: var(--crimson); }
+    .ticker-item span.rate { color: var(--amber); margin-left: 4px; }
+    .container { max-width: 1460px; margin: 0 auto; padding: 18px 22px 60px; }
+
+    /* 1-Second Dynamic Color-Changing Truth Banner */
+    .truth-banner {
+      background: linear-gradient(90deg, #19040A 0%, #0D1117 50%, #19040A 100%);
+      border: 2px solid var(--crimson);
+      border-radius: 10px;
+      padding: 14px 20px;
+      text-align: center;
+      margin-bottom: 16px;
+      transition: border-color 0.45s ease, box-shadow 0.45s ease;
+    }
+    .truth-headline {
+      font-size: clamp(1.05rem, 1.9vw, 1.45rem);
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: color 0.45s ease;
+      margin: 0 0 4px 0;
+    }
+    .truth-sub {
+      color: #C5CCD8;
+      font-size: 0.86rem;
+      margin: 0;
+    }
+
+    .hero {
+      background: radial-gradient(circle at top right, #310711 0%, #0E1117 55%, #160409 100%);
+      border: 1px solid rgba(255, 30, 56, 0.55);
+      border-left: 6px solid var(--crimson);
+      border-radius: 12px;
+      padding: 22px 26px;
+      margin-bottom: 18px;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--crimson);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(1.35rem, 2.3vw, 2.0rem); line-height: 1.18; color: #fff; }
+    .hero h1 span { color: var(--crimson); }
+    .hero p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 10px; margin-bottom: 18px; }
+    .kpi-card { background: var(--panel); border: 1px solid var(--border); border-top: 4px solid var(--crimson); border-radius: 9px; padding: 12px 14px; }
+    .kpi-card.amber { border-top-color: var(--amber); }
+    .kpi-card.orange { border-top-color: var(--orange); }
+    .kpi-num { font-size: 1.42rem; font-weight: 900; color: var(--crimson); font-family: "SF Mono", monospace; }
+    .kpi-card.amber .kpi-num { color: var(--amber); }
+    .kpi-card.orange .kpi-num { color: var(--orange); }
+    .kpi-title { font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin: 4px 0; }
+    .kpi-sub { font-size: 0.75rem; color: var(--muted); }
+
+    .tabs { display: flex; flex-wrap: wrap; gap: 7px; border-bottom: 1px solid var(--border); padding-bottom: 12px; margin-bottom: 18px; }
+    .tab-btn {
+      background: var(--panel); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 7px; padding: 9px 13px; font-size: 0.83rem; font-weight: 700; cursor: pointer;
+    }
+    .tab-btn:hover { color: #fff; border-color: var(--crimson); }
+    .tab-btn.active { background: var(--crimson); color: #fff; border-color: var(--crimson); }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 16px; margin-bottom: 16px; }
+    .box { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin-bottom: 16px; }
+    .box h2, .box h3 { margin: 0 0 10px; font-size: 1.06rem; color: #fff; }
+    .box h2 span { color: var(--crimson); }
+
+    .control-row {
+      display: flex; flex-wrap: wrap; gap: 14px; align-items: center;
+      margin-bottom: 14px; background: var(--panel-2); padding: 12px 16px;
+      border-radius: 8px; border: 1px solid var(--border);
+    }
+    label { font-size: 0.83rem; font-weight: 700; color: var(--muted); display: flex; flex-direction: column; gap: 5px; }
+    input[type="range"] { accent-color: var(--crimson); width: 210px; }
+    select, input[type="search"] {
+      background: #090C12; color: #fff; border: 1px solid var(--border);
+      border-radius: 6px; padding: 7px 10px; font-size: 0.86rem;
+    }
+    .btn-primary {
+      background: var(--crimson); color: #fff; border: none; border-radius: 7px;
+      padding: 10px 16px; font-weight: 800; font-size: 0.88rem; cursor: pointer;
+    }
+    .btn-primary:hover { background: #E0162E; }
+
+    .verdict {
+      background: #2B050D; border: 2px solid var(--crimson); color: var(--crimson);
+      font-size: 1.28rem; font-weight: 900; letter-spacing: 0.06em; text-align: center;
+      padding: 12px; border-radius: 8px; margin-bottom: 12px;
+    }
+
+    table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid #1C2230; text-align: left; }
+    th { color: var(--amber); font-weight: 800; background: #121620; position: sticky; top: 0; }
+    tr:hover { background: #171C28; }
+    .table-wrap { max-height: 450px; overflow: auto; border: 1px solid var(--border); border-radius: 8px; }
+    a.src-link { color: #38BDF8; font-weight: 700; text-decoration: none; }
+    a.src-link:hover { text-decoration: underline; }
+
+    .pill { display: inline-block; padding: 2px 7px; border-radius: 4px; font-size: 0.72rem; font-weight: 800; }
+    .pill-crit { background: rgba(255,30,56,0.22); color: #FF4D62; border: 1px solid #FF1E38; }
+    .pill-sev { background: rgba(255,87,34,0.20); color: #FF784E; border: 1px solid #FF5722; }
+    .pill-warn { background: rgba(255,176,32,0.18); color: #FFB020; border: 1px solid #FFB020; }
+
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 12px; }
+    .horror-card { background: var(--panel-2); border: 1px solid var(--border); border-left: 4px solid var(--crimson); border-radius: 8px; padding: 14px 16px; }
+    .horror-card .tag { color: var(--amber); font-size: 0.75rem; font-weight: 800; text-transform: uppercase; }
+    .horror-card h4 { margin: 5px 0 6px; color: #fff; font-size: 0.98rem; }
+    .horror-card p { margin: 0; color: var(--muted); font-size: 0.85rem; }
+    .lie-box { background: #1D060C; border: 1px solid var(--crimson); border-radius: 8px; padding: 14px 16px; }
+    .footer { text-align: center; color: var(--muted); font-size: 0.80rem; margin-top: 32px; border-top: 1px solid var(--border); padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <div class="ticker-bar">
+    <div class="ticker-item">UK NATIONAL DEBT: <strong id="tick-nat">£3,020,000,000,000</strong> <span class="rate">(+£3,647/sec)</span></div>
+    <div class="ticker-item">UNPAID STUDENT DEBT: <strong id="tick-stu">£294,600,000,000</strong> <span class="rate">(+£634/sec)</span></div>
+    <div class="ticker-item">RACE HATE CRIMES: <strong>107,926 / YR</strong> <span class="rate">(1 EVERY 4.9 MINS)</span></div>
+    <div class="ticker-item">UK COLLAPSE INDEX: <strong>80.9 → 98.0/100</strong> <span class="rate">(96.4% PCA LOCKSTEP)</span></div>
+  </div>
+
+  <div class="container">
+    <!-- 1-SECOND COLOR-CHANGING TRUTH BANNER -->
+    <div id="truth-banner" class="truth-banner">
+      <div id="truth-headline" class="truth-headline">WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA.</div>
+      <p class="truth-sub">No propaganda. No cover-ups. Every single claim links directly to its original GOV.UK, OfS, NAO, HESA, ONS, Home Office, NHS, Ofwat, Environment Agency, DWP &amp; FOI report (see Tab 10 to verify or download every CSV).</p>
+    </div>
+
+    <div class="hero">
+      <div class="hero-badge">V2 MAXIMUM CARNAGE FORENSIC AI TERMINAL • 8 ML ENGINES • 15 VERIFIED DATASETS • ZERO POSITIVE SPIN</div>
+      <h1><span>How the UK Scams &amp; Exploits International Students:</span> Daylight Robbery in Fees &amp; 810% Visa Markups, The £50k Debt Trap, Fake Job Promises, Rigged Monopolies &amp; How a Broke UK Is Collapsing</h1>
+      <p>Authored by <a href="https://github.com/sandeeprai-ai" style="color:#FF1E38;font-weight:800;text-decoration:none">Sandeep Rai (@sandeeprai-ai)</a> • All 10 collapse pillars verified against official UK public records (Dec 2026).</p>
+    </div>
+
+    <div class="kpi-grid">
+      <div class="kpi-card"><div class="kpi-num">£3.06T</div><div class="kpi-title">UK Debt (Oct 2026)</div><div class="kpi-sub">95.8% GDP (+£46.9B in 1 mo)</div></div>
+      <div class="kpi-card"><div class="kpi-num">£294.6B</div><div class="kpi-title">Student Loan Hole</div><div class="kpi-sub">+£20B/yr; 150k owe &gt;£100k</div></div>
+      <div class="kpi-card orange"><div class="kpi-num">+941%</div><div class="kpi-title">ILR / Visa Markups</div><div class="kpi-sub">ILR £3,226 vs £310 (Oct ODS)</div></div>
+      <div class="kpi-card"><div class="kpi-num">£55.7B</div><div class="kpi-title">5-Yr Foreign Drain</div><div class="kpi-sub">India £19.4B • Nigeria £6.9B</div></div>
+      <div class="kpi-card amber"><div class="kpi-num">£102.7B</div><div class="kpi-title">HS2 Train Disaster</div><div class="kpi-sub">38.6x costlier/mi than China</div></div>
+      <div class="kpi-card"><div class="kpi-num">369,000</div><div class="kpi-title">Raw Sewage Spills</div><div class="kpi-sub">3.36M hrs • £76.3B water debt</div></div>
+      <div class="kpi-card orange"><div class="kpi-num">4.0M Kids</div><div class="kpi-title">UK Child Poverty</div><div class="kpi-sub">27% of kids • 2.6M food parcels</div></div>
+      <div class="kpi-card"><div class="kpi-num">107,926</div><div class="kpi-title">Record Race Hate</div><div class="kpi-sub">+9% ALL-TIME HIGH • +15% Muslim</div></div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="t-unis">💀 University Death Watch</button>
+      <button class="tab-btn" data-tab="t-calc">💸 Multi-Currency Robbery Calculator</button>
+      <button class="tab-btn" data-tab="t-victims">🌍 Country Victims (£55.7B)</button>
+      <button class="tab-btn" data-tab="t-mono">🕸️ 810% Visas &amp; Monopolies</button>
+      <button class="tab-btn" data-tab="t-sewage">💩 Sewage, £102B HS2 &amp; Poverty</button>
+      <button class="tab-btn" data-tab="t-soc">🔥 Racism, NHS &amp; Bankrupt Cities</button>
+      <button class="tab-btn" data-tab="t-lies">🎭 Agent Lie Detector</button>
+      <button class="tab-btn" data-tab="t-map">🗺️ UK Misery Map &amp; Collapse Index</button>
+      <button class="tab-btn" data-tab="t-fc">📉 10 Horrors &amp; 2030 Forecast</button>
+      <button class="tab-btn" data-tab="t-src">📂 Verify Official Sources &amp; CSVs</button>
+    </div>
+
+    <!-- TAB 1: UNIVERSITIES -->
+    <div id="t-unis" class="tab-panel active">
+      <div class="control-row">
+        <label><span>Visa Crash / BNU Licence-Kill Shock: <strong id="shock-val" style="color:var(--crimson)">-25%</strong></span>
+          <input id="shock-slider" type="range" min="10" max="85" step="5" value="25" />
+        </label>
+        <label><span>Search 45 UK Universities</span><input id="uni-search" type="search" placeholder="BNU, Dundee, Coventry, Cardiff..." /></label>
+        <div style="margin-left:auto; font-family:monospace; font-size:0.95rem;">
+          Simulated Annual Revenue Wiped (45 Unis): <strong id="shock-total" style="color:var(--crimson); font-size:1.25rem;">£958.5M</strong>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="box"><h2>Top 20 UK Universities on <span>AI Death Watch</span></h2><div id="chart-unis" style="height:490px;"></div></div>
+        <div class="box"><h2>TreeSHAP: <span>What Kills UK Universities</span></h2><div id="chart-shap" style="height:490px;"></div></div>
+      </div>
+      <div class="box"><h3>Full 45-University Forensic Ledger (XGBoost + LightGBM + RandomForest CV AUC = 0.9893)</h3><div class="table-wrap"><table id="uni-table"></table></div></div>
+    </div>
+
+    <!-- TAB 2: MULTI-CURRENCY STUDENT ROBBERY CALCULATOR + SHAREABLE CARD -->
+    <div id="t-calc" class="tab-panel">
+      <div class="grid-2">
+        <div class="box">
+          <h2>Multi-Currency <span>International Student Robbery Calculator</span></h2>
+          <div class="control-row" style="flex-direction:column; align-items:stretch;">
+            <label>Display Currency (See Your Real Home-Currency Wipeout)
+              <select id="calc-curr">
+                <option value="GBP|£|1">🇬🇧 British Pound (GBP £)</option>
+                <option value="INR|₹|109" selected>🇮🇳 Indian Rupee (INR ₹ — 1 GBP = ₹109)</option>
+                <option value="NGN|₦|2050">🇳🇬 Nigerian Naira (NGN ₦ — 1 GBP = ₦2,050)</option>
+                <option value="PKR|PKR |358">🇵🇰 Pakistani Rupee (PKR — 1 GBP = 358)</option>
+                <option value="BDT|BDT |154">🇧🇩 Bangladeshi Taka (BDT — 1 GBP = 154)</option>
+                <option value="CNY|¥|9.25">🇨🇳 Chinese Yuan (CNY ¥ — 1 GBP = ¥9.25)</option>
+              </select>
+            </label>
+            <label>UK University City <select id="calc-city"></select></label>
+            <label>1-Year International Tuition: <strong id="lbl-tuition" style="color:var(--crimson)">£19,500</strong>
+              <input id="calc-tuition" type="range" min="15000" max="38000" step="500" value="19500" style="width:100%" />
+            </label>
+            <label>Home-Country Loan APR: <strong id="lbl-apr" style="color:var(--amber)">12.0%</strong>
+              <input id="calc-apr" type="range" min="6" max="20" step="0.5" value="12.0" style="width:100%" />
+            </label>
+            <label>Realistic Sponsored Visa Job Odds (140:1 market): <strong id="lbl-odds" style="color:var(--orange)">12%</strong>
+              <input id="calc-odds" type="range" min="5" max="30" step="1" value="12" style="width:100%" />
+            </label>
+          </div>
+          <div id="calc-verdict" class="verdict">CERTIFIED FINANCIAL SUICIDE</div>
+          <div class="kpi-grid" style="grid-template-columns:repeat(2,1fr); margin-bottom:12px;">
+            <div class="kpi-card"><div class="kpi-num" id="out-net">-£54,200</div><div class="kpi-title">3-Yr Net Loss (GBP)</div><div class="kpi-sub" id="out-local">Home Currency Loss</div></div>
+            <div class="kpi-card amber"><div class="kpi-num" id="out-upfront">£16,560</div><div class="kpi-title">Upfront Cash Rent Trap</div><div class="kpi-sub" id="out-upfront-sub">Demanded cash without UK guarantor</div></div>
+            <div class="kpi-card orange"><div class="kpi-num" id="out-exit">88%</div><div class="kpi-title">Forced Exit (No Sponsor)</div><div class="kpi-sub">Leave UK after 2-yr Graduate Visa expires</div></div>
+            <div class="kpi-card"><div class="kpi-num" id="out-sp500">+£82,900</div><div class="kpi-title">Beaten by S&amp;P 500 ETF</div><div class="kpi-sub">Extra wealth from doing literally NOTHING</div></div>
+          </div>
+          <button id="btn-share-card" class="btn-primary" style="width:100%;">📸 Download Shareable "UK Degree Scam" Verdict Card (PNG)</button>
+        </div>
+        <div class="box"><h2>Escape Arbitrage: <span>£50,000 Over 5 Years</span></h2><div id="chart-escape" style="height:560px;"></div></div>
+      </div>
+    </div>
+
+    <!-- TAB 3: COUNTRY VICTIMS -->
+    <div id="t-victims" class="tab-panel">
+      <div class="grid-2">
+        <div class="box"><h2>5-Year Capital Drained From Top 7 Source Nations <span>(£55.7B Total)</span></h2><div id="chart-victims" style="height:440px;"></div></div>
+        <div class="box"><h2>Home-Country Double-Whammy: <span>Loan APR + FX Crash vs GBP</span></h2><div id="chart-fx" style="height:440px;"></div></div>
+      </div>
+      <div class="box"><h3>Country-by-Country Victim Breakdown</h3><div class="table-wrap"><table id="victims-table"></table></div></div>
+    </div>
+
+    <!-- TAB 4: MONOPOLIES -->
+    <div id="t-mono" class="tab-panel">
+      <div class="grid-2">
+        <div class="box"><h2>Home Office Visa Fee vs. <span>Real Admin Cost (+810%)</span></h2><div id="chart-visa" style="height:440px;"></div></div>
+        <div class="box"><h2>Britain's 8 Rigged <span>Monopolies &amp; Cartels</span></h2><div id="chart-mono" style="height:440px;"></div></div>
+      </div>
+      <div class="box"><h3>Official Monopoly &amp; Cartel Forensic Breakdown (£118B+ Combined Debt &amp; Extraction Scale)</h3><div class="table-wrap"><table id="mono-table"></table></div></div>
+    </div>
+
+    <!-- TAB 5: SEWAGE, HS2 & POVERTY / EXODUS -->
+    <div id="t-sewage" class="tab-panel">
+      <div class="grid-2">
+        <div class="box"><h2>Sewage Britain: <span>369,000 Raw Sewage Spills &amp; £76.3B Debt</span></h2><div id="chart-sewage" style="height:430px;"></div></div>
+        <div class="box"><h2>£102.7B HS2 Disaster: <span>38.6x Costlier Per Mile Than China</span></h2><div id="chart-hs2" style="height:430px;"></div></div>
+      </div>
+      <div class="box">
+        <h3>Domestic Decay Inside a G7 Country: 4M Poor Kids, 2.6M Food Parcels, 16,500 Millionaire Exodus &amp; +25% Liquidations</h3>
+        <div id="poverty-grid" class="card-grid"></div>
+      </div>
+    </div>
+
+    <!-- TAB 6: RACISM, NHS & COUNCILS -->
+    <div id="t-soc" class="tab-panel">
+      <div class="grid-2">
+        <div class="box"><h2>Home Office: <span>Record 107,926 Race Hate Crimes (+9%)</span></h2><div id="chart-hate" style="height:430px;"></div></div>
+        <div class="box"><h2>Bankrupt UK Councils <span>(Section 114 &amp; Bailouts)</span></h2><div id="chart-councils" style="height:430px;"></div></div>
+      </div>
+      <div class="box"><h3>Official Home Office Hate Crime Breakdown — Year Ending March 2026 (146,825 Total Offences)</h3><div class="table-wrap"><table id="hate-table"></table></div></div>
+    </div>
+
+    <!-- TAB 7: INTERACTIVE AGENT LIE DETECTOR -->
+    <div id="t-lies" class="tab-panel">
+      <div class="box">
+        <h2>Interactive <span>UK University &amp; Commission-Agent Lie Detector</span></h2>
+        <div class="control-row">
+          <label style="flex:1;">Pick Any Classic UK Brochure / Agent Sales Pitch to Debunk Instantly:
+            <select id="lie-select" style="width:100%;"></select>
+          </label>
+        </div>
+        <div id="lie-spotlight" class="lie-box" style="margin-bottom:16px;"></div>
+        <h3>All 10 Debunked UK Student Lies With Official Receipts</h3>
+        <div id="lies-grid" class="card-grid"></div>
+      </div>
+    </div>
+
+    <!-- TAB 8: UK MISERY MAP & MASTER AI COLLAPSE INDEX -->
+    <div id="t-map" class="tab-panel">
+      <div class="grid-2">
+        <div class="box"><h2>Island of Collapse: <span>Interactive UK City Misery Map</span></h2><div id="chart-map" style="height:490px;"></div></div>
+        <div class="box"><h2>Master AI <span>UK Collapse Index (0–100 | 96.4% PCA Lockstep)</span></h2><div id="chart-ci" style="height:490px;"></div></div>
+      </div>
+      <div class="box"><h3>16-City UK Misery Ledger</h3><div class="table-wrap"><table id="map-table"></table></div></div>
+    </div>
+
+    <!-- TAB 9: 10 HIDDEN HORRORS & 2030 FORECAST -->
+    <div id="t-fc" class="tab-panel">
+      <div class="control-row">
+        <label>Select UK Collapse Trajectory (2016–2030 AI Forecast)
+          <select id="fc-select">
+            <option value="national_debt_gbp_tn">UK National Debt (£ Trillions)</option>
+            <option value="student_loan_debt_gbp_bn">Unpaid Student Loan Hole (£ Billions)</option>
+            <option value="race_hate_crimes_k">Police-Recorded Race Hate Crimes (Thousands)</option>
+            <option value="avg_uk_private_rent_monthly_gbp">Average UK Monthly Rent (£)</option>
+            <option value="apps_per_grad_job">Applications Per Graduate Job</option>
+            <option value="intl_student_visas_k">Foreign Student Visas CRASHING (Thousands)</option>
+            <option value="ofs_high_risk_universities">Universities at OfS Failure Risk (#)</option>
+          </select>
+        </label>
+      </div>
+      <div class="grid-2">
+        <div class="box"><h2>2016–2030 <span>UK Doom-Loop AI Forecast</span></h2><div id="chart-fc" style="height:420px;"></div></div>
+        <div class="box"><h2>10,000-Run Monte Carlo: <span>£ Billions Wiped (2026–2030)</span></h2><div id="chart-mc" style="height:420px;"></div></div>
+      </div>
+      <div class="box"><h2>10 Brutal Hidden UK Traps <span>Foreign Students NEVER Hear Before Landing</span></h2><div id="horror-grid" class="card-grid"></div></div>
+    </div>
+
+    <!-- TAB 10: VERIFY OFFICIAL SOURCES & RAW DATASETS -->
+    <div id="t-src" class="tab-panel">
+      <div class="box">
+        <h2>11 Authentic Unmodified <span>Raw UK Government Files (`data/raw/`)</span></h2>
+        <p style="color:var(--muted); margin-top:0;">Downloaded directly from <code>gov.uk</code> and <code>ons.gov.uk</code> with SHA-256 checksums — click any raw `.ods`, `.xlsx`, `.csv`, or `.json` file below to inspect the unmodified primary government data.</p>
+        <div class="table-wrap" style="max-height:360px;"><table id="raw-table"></table></div>
+      </div>
+      <div class="box">
+        <h2>Verify Every Single Number: <span>23 Live-Tested Official UK Portals (Zero 404s) + Exact Steps</span></h2>
+        <p style="color:var(--muted); margin-top:0;">We don't hate the UK — we just refuse to hide official UK data. Every single link below returned HTTP 200 on live verification.</p>
+        <div class="table-wrap" style="max-height:560px;"><table id="src-table"></table></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      AUTHOR: <a href="https://github.com/sandeeprai-ai" style="color:#FF1E38;text-decoration:none;font-weight:700">Sandeep Rai (@sandeeprai-ai)</a> • WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA • Zero Positive Spin
+    </div>
+  </div>
+
+  <script>
+    const D = window.UK_AUTOPSY_DATA;
+    const DARK_LAYOUT = {
+      paper_bgcolor: "#0E1117", plot_bgcolor: "#0E1117",
+      font: { color: "#F4F6FA", family: "Inter, sans-serif" },
+      xaxis: { gridcolor: "#1F2633", zerolinecolor: "#394457" },
+      yaxis: { gridcolor: "#1F2633", zerolinecolor: "#394457" },
+      margin: { l: 170, r: 28, t: 24, b: 44 },
+    };
+
+    // 1-SECOND COLOR-CHANGING TRUTH BANNER
+    const BANNER_COLORS = ["#FF1E38", "#FF5722", "#FFB020", "#38BDF8", "#FF006E", "#F4F6FA"];
+    let cIdx = 0;
+    const bannerEl = document.getElementById("truth-banner");
+    const headlineEl = document.getElementById("truth-headline");
+    function cycleBannerColor() {
+      const col = BANNER_COLORS[cIdx % BANNER_COLORS.length];
+      headlineEl.style.color = col;
+      bannerEl.style.borderColor = col;
+      bannerEl.style.boxShadow = `0 0 18px ${col}33`;
+      cIdx++;
+    }
+    cycleBannerColor();
+    setInterval(cycleBannerColor, 1000);
+
+    // Live ticking debt counters
+    const t0 = Date.now();
+    setInterval(() => {
+      const elapsed = (Date.now() - t0) / 1000;
+      document.getElementById("tick-nat").textContent = "£" + Math.floor(D.live_bleed_rates.national_debt_base_gbp + elapsed * D.live_bleed_rates.national_debt_gbp_per_sec).toLocaleString();
+      document.getElementById("tick-stu").textContent = "£" + Math.floor(D.live_bleed_rates.student_debt_base_gbp + elapsed * D.live_bleed_rates.student_debt_gbp_per_sec).toLocaleString();
+    }, 250);
+
+    // Tabs
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.dataset.tab).classList.add("active");
+        window.dispatchEvent(new Event("resize"));
+      });
+    });
+
+    // TAB 1: University Death Watch
+    function renderUniTab() {
+      const shock = Number(document.getElementById("shock-slider").value);
+      const q = document.getElementById("uni-search").value.trim().toLowerCase();
+      document.getElementById("shock-val").textContent = `-${shock}%`;
+      const filtered = D.universities.filter(u => !q || u.university.toLowerCase().includes(q) || u.short_name.toLowerCase().includes(q) || u.city.toLowerCase().includes(q) || u.regulatory_status.toLowerCase().includes(q));
+      const totalLoss = filtered.reduce((acc, u) => acc + (u.intl_fee_income_gbp_m * shock / 100), 0);
+      document.getElementById("shock-total").textContent = `£${totalLoss.toFixed(1)}M / yr`;
+
+      const top20 = filtered.slice(0, 20).reverse();
+      Plotly.react("chart-unis", [{
+        type: "bar", orientation: "h", y: top20.map(u => u.short_name), x: top20.map(u => u.collapse_risk_score),
+        text: top20.map(u => `${u.collapse_risk_score} | -£${(u.intl_fee_income_gbp_m * shock / 100).toFixed(0)}M`),
+        textposition: "outside",
+        marker: { color: top20.map(u => u.collapse_risk_score >= 85 ? "#FF1E38" : (u.collapse_risk_score >= 75 ? "#FF5722" : "#FFB020")) },
+      }], { ...DARK_LAYOUT, xaxis: { ...DARK_LAYOUT.xaxis, range: [0, 130], title: "AI Collapse Risk Score (0-100)" }, margin: { l: 125, r: 24, t: 16, b: 44 } }, { responsive: true });
+
+      const sh = [...D.shap_importance].reverse();
+      Plotly.react("chart-shap", [{
+        type: "bar", orientation: "h", y: sh.map(s => s.plain_label), x: sh.map(s => s.importance_share_pct),
+        text: sh.map(s => `${s.importance_share_pct}%`), textposition: "outside", marker: { color: "#FF1E38" },
+      }], { ...DARK_LAYOUT, xaxis: { ...DARK_LAYOUT.xaxis, range: [0, 42], title: "XGBoost TreeSHAP Share (%)" }, margin: { l: 255, r: 30, t: 16, b: 44 } }, { responsive: true });
+
+      document.getElementById("uni-table").innerHTML = `<thead><tr><th>Rank</th><th>University &amp; Real Crisis</th><th>Risk</th><th>Status</th><th>Margin</th><th>Intl %</th><th>Completion</th><th>Agents</th><th>-${shock}% Loss</th></tr></thead><tbody>` +
+        filtered.map(u => {
+          const cls = u.collapse_risk_score >= 85 ? "pill-crit" : (u.collapse_risk_score >= 70 ? "pill-sev" : "pill-warn");
+          return `<tr><td><strong>#${u.death_watch_rank}</strong></td><td><strong>${u.university}</strong><br><span style="color:#9BA4B5;font-size:0.75rem">${u.crisis_headline}</span></td><td><span class="pill ${cls}">${u.collapse_risk_score}/100</span></td><td>${u.regulatory_status}</td><td style="color:#FF4D62;font-weight:700">${u.operating_margin_pct}%</td><td>${u.intl_fee_dependency_pct}%</td><td style="color:${u.intl_completion_rate_pct < 85 ? '#FF1E38' : '#FFB020'};font-weight:700">${u.intl_completion_rate_pct}%</td><td>£${u.agent_commission_spend_gbp_m}M</td><td style="color:#FF1E38;font-weight:800">-£${(u.intl_fee_income_gbp_m * shock / 100).toFixed(1)}M</td></tr>`;
+        }).join("") + `</tbody>`;
+    }
+    document.getElementById("shock-slider").addEventListener("input", renderUniTab);
+    document.getElementById("uni-search").addEventListener("input", renderUniTab);
+    renderUniTab();
+
+    // TAB 2: Multi-Currency Calculator + Shareable PNG Verdict Card
+    const citySel = document.getElementById("calc-city");
+    D.cities.forEach((c, i) => {
+      const opt = document.createElement("option");
+      opt.value = i;
+      opt.textContent = `${c.city} (Rent £${c.monthly_student_rent_gbp}/mo | Upfront Cash £${c.upfront_cash_rent_trap_gbp.toLocaleString()})`;
+      citySel.appendChild(opt);
+    });
+    let lastCalcState = {};
+    function formatLocal(gbpAbs, code, sym, rate) {
+      const val = gbpAbs * rate;
+      if (code === "INR" || code === "BDT") return `${sym}${(val / 1e5).toFixed(1)} Lakhs LOST`;
+      if (code === "PKR") return `PKR ${(val / 1e7).toFixed(2)} Crore LOST`;
+      if (code === "NGN") return `₦${(val / 1e6).toFixed(1)} Million LOST`;
+      return `${sym}${Math.round(val).toLocaleString()} LOST`;
+    }
+    function recalcStudent() {
+      const c = D.cities[Number(citySel.value)];
+      const [code, sym, rateStr] = document.getElementById("calc-curr").value.split("|");
+      const rate = Number(rateStr);
+      const tuition = Number(document.getElementById("calc-tuition").value);
+      const apr = Number(document.getElementById("calc-apr").value) / 100;
+      const odds = Number(document.getElementById("calc-odds").value) / 100;
+      document.getElementById("lbl-tuition").textContent = "£" + tuition.toLocaleString();
+      document.getElementById("lbl-apr").textContent = (apr * 100).toFixed(1) + "%";
+      document.getElementById("lbl-odds").textContent = Math.round(odds * 100) + "%";
+
+      const yr1Cost = tuition + 12 * (c.monthly_student_rent_gbp + c.monthly_living_ex_rent_gbp) + 1722 + 2100;
+      const yr1Earn = 10200;
+      const yr23Cost = 24 * (c.monthly_student_rent_gbp * 1.07 + c.monthly_living_ex_rent_gbp * 1.06) + 3300 + 3007;
+      const yr23Earn = odds * 47000 + (1 - odds) * 29000;
+      const principal = Math.max(0.80 * (yr1Cost - yr1Earn), 12000);
+      const interest = principal * (Math.pow(1 + apr, 3) - 1);
+      const net = Math.round(yr1Earn + yr23Earn - yr1Cost - yr23Cost - interest - (1 - odds) * 1800);
+      const sp500Gap = Math.round(28712 - net);
+      const localText = formatLocal(Math.abs(net), code, sym, rate);
+      const verdict = net <= -35000 ? "CERTIFIED FINANCIAL SUICIDE" : (net <= -20000 ? "SEVERE £50K DEBT TRAP" : "BLEEDING RED — NEGATIVE ROI");
+
+      lastCalcState = { city: c.city, tuition, net, localText, upfront: c.upfront_cash_rent_trap_gbp, exitPct: Math.round((1 - odds) * 100), sp500Gap, verdict };
+      document.getElementById("calc-verdict").textContent = verdict;
+      document.getElementById("out-net").textContent = `-£${Math.abs(net).toLocaleString()}`;
+      document.getElementById("out-local").textContent = localText;
+      document.getElementById("out-upfront").textContent = `£${c.upfront_cash_rent_trap_gbp.toLocaleString()}`;
+      document.getElementById("out-upfront-sub").textContent = `${c.upfront_months_demanded} months rent cash upfront in ${c.city}`;
+      document.getElementById("out-exit").textContent = `${lastCalcState.exitPct}%`;
+      document.getElementById("out-sp500").textContent = `+£${sp500Gap.toLocaleString()}`;
+    }
+    ["calc-city", "calc-curr", "calc-tuition", "calc-apr", "calc-odds"].forEach(id => document.getElementById(id).addEventListener("input", recalcStudent));
+    recalcStudent();
+
+    // Shareable Verdict Card PNG Generator (HTML5 Canvas)
+    document.getElementById("btn-share-card").addEventListener("click", () => {
+      const s = lastCalcState;
+      const cv = document.createElement("canvas");
+      cv.width = 1080; cv.height = 600;
+      const ctx = cv.getContext("2d");
+      ctx.fillStyle = "#07080B"; ctx.fillRect(0, 0, 1080, 600);
+      ctx.strokeStyle = "#FF1E38"; ctx.lineWidth = 8; ctx.strokeRect(16, 16, 1048, 568);
+      ctx.fillStyle = "#FF1E38"; ctx.font = "900 28px sans-serif";
+      ctx.fillText("HOW THE UK SCAMS INTERNATIONAL STUDENTS — PERSONAL VERDICT", 48, 76);
+      ctx.fillStyle = "#9BA4B5"; ctx.font = "600 18px sans-serif";
+      ctx.fillText("WE DON'T HATE THE UK — WE JUST SHOW THE OFFICIAL UK GOVERNMENT DATA", 48, 110);
+      ctx.fillStyle = "#2A050D"; ctx.fillRect(48, 140, 984, 72);
+      ctx.strokeStyle = "#FF1E38"; ctx.lineWidth = 3; ctx.strokeRect(48, 140, 984, 72);
+      ctx.fillStyle = "#FF1E38"; ctx.font = "900 36px sans-serif";
+      ctx.fillText(`AI VERDICT: ${s.verdict}`, 74, 188);
+      ctx.fillStyle = "#F4F6FA"; ctx.font = "800 44px monospace";
+      ctx.fillText(`3-Year Net Loss: -£${Math.abs(s.net).toLocaleString()}`, 48, 286);
+      ctx.fillStyle = "#FFB020"; ctx.font = "800 32px monospace";
+      ctx.fillText(`Home Currency Impact: ${s.localText}`, 48, 342);
+      ctx.fillStyle = "#E2E8F0"; ctx.font = "600 24px sans-serif";
+      ctx.fillText(`City: ${s.city}  |  Tuition: £${s.tuition.toLocaleString()}  |  Upfront Cash Rent Trap: £${s.upfront.toLocaleString()}`, 48, 412);
+      ctx.fillText(`Forced Exit Probability (No Visa Sponsor): ${s.exitPct}%  |  140:1 Graduate Job Lottery`, 48, 456);
+      ctx.fillStyle = "#38BDF8"; ctx.font = "800 26px sans-serif";
+      ctx.fillText(`Literally Buying S&P 500 ETF Beats This UK Degree By: +£${s.sp500Gap.toLocaleString()}`, 48, 508);
+      ctx.fillStyle = "#9BA4B5"; ctx.font = "600 16px monospace";
+      ctx.fillText("github.com/sandeeprai-ai/how-uk-scams-international-students  |  Author: Sandeep Rai (@sandeeprai-ai)", 48, 558);
+      const a = document.createElement("a");
+      a.download = `uk-degree-scam-verdict-${s.city.toLowerCase()}.png`;
+      a.href = cv.toDataURL("image/png");
+      a.click();
+    });
+
+    const esc = [...D.escape_arbitrage].sort((a, b) => a.net_5yr_gain_or_loss_gbp - b.net_5yr_gain_or_loss_gbp);
+    Plotly.react("chart-escape", [{
+      type: "bar", orientation: "h", y: esc.map(e => e.path_name), x: esc.map(e => e.net_5yr_gain_or_loss_gbp),
+      text: esc.map(e => (e.net_5yr_gain_or_loss_gbp >= 0 ? "+" : "-") + "£" + Math.abs(e.net_5yr_gain_or_loss_gbp).toLocaleString()),
+      textposition: "outside",
+      marker: { color: esc.map(e => e.category.includes("UK") ? "#FF1E38" : (e.net_5yr_gain_or_loss_gbp < 0 ? "#FFB020" : "#38BDF8")) },
+    }], { ...DARK_LAYOUT, xaxis: { ...DARK_LAYOUT.xaxis, range: [-72000, 44000], title: "5-Year Net Wealth Change on £50,000 (£ GBP)" }, margin: { l: 255, r: 30, t: 16, b: 44 } }, { responsive: true });
+
+    // TAB 3: Country Victims
+    const cv = [...D.country_victims].sort((a, b) => a.cum_5yr_gbp_bn_drained - b.cum_5yr_gbp_bn_drained);
+    Plotly.react("chart-victims", [{
+      type: "bar", orientation: "h", y: cv.map(c => `${c.country} (${c.currency_code})`), x: cv.map(c => c.cum_5yr_gbp_bn_drained),
+      text: cv.map(c => `£${c.cum_5yr_gbp_bn_drained}B | ${c.local_loss_label}`), textposition: "outside",
+      marker: { color: cv.map(c => c.cum_5yr_gbp_bn_drained >= 10 ? "#FF1E38" : (c.cum_5yr_gbp_bn_drained >= 5 ? "#FF5722" : "#FFB020")) },
+    }], { ...DARK_LAYOUT, xaxis: { ...DARK_LAYOUT.xaxis, range: [0, 30], title: "5-Year Capital Drained (£ Billions)" }, margin: { l: 135, r: 24, t: 16, b: 44 } }, { responsive: true });
+
+    const cfx = [...D.country_victims].sort((a, b) => a.effective_home_loan_pain_pct - b.effective_home_loan_pain_pct);
+    Plotly.react("chart-fx", [
+      { type: "bar", orientation: "h", name: "Loan APR (%)", y: cfx.map(c => c.country), x: cfx.map(c => c.typical_loan_apr_pct), marker: { color: "#FFB020" } },
+      { type: "bar", orientation: "h", name: "Annualized FX Crash vs GBP (%)", y: cfx.map(c => c.country), x: cfx.map(c => Number((c.fx_5yr_crash_pct / 5).toFixed(1))), marker: { color: "#FF1E38" }, text: cfx.map(c => `${c.effective_home_loan_pain_pct}%/yr`), textposition: "outside" },
+    ], { ...DARK_LAYOUT, barmode: "stack", xaxis: { ...DARK_LAYOUT.xaxis, range: [0, 92], title: "Combined Annual Home-Currency Burn (%)" }, margin: { l: 115, r: 24, t: 16, b: 44 }, legend: { orientation: "h", y: 1.08 } }, { responsive: true });
+
+    document.getElementById("victims-table").innerHTML = `<thead><tr><th>Country</th><th>5-Yr Drained (£B)</th><th>Typical 3-Yr Loss</th><th>5-Yr FX Crash</th><th>Loan APR</th><th>Ground Reality</th></tr></thead><tbody>` +
+      D.country_victims.map(c => `<tr><td><strong>${c.country}</strong></td><td style="color:#FF1E38;font-weight:800">£${c.cum_5yr_gbp_bn_drained}B</td><td style="color:#FFB020;font-weight:800">${c.local_loss_label}</td><td>-${c.fx_5yr_crash_pct}%</td><td>${c.typical_loan_apr_pct}%</td><td style="color:#C5CCD8">${c.plain_english_pain}</td></tr>`).join("") + `</tbody>`;
+
+    // TAB 4: Visas & Monopolies
+    const visa = [...D.visa_markups].sort((a, b) => a.markup_pct - b.markup_pct);
+    Plotly.react("chart-visa", [
+      { type: "bar", orientation: "h", name: "UK Fee Charged (£)", y: visa.map(v => v.visa_product), x: visa.map(v => v.uk_fee_gbp), marker: { color: "#FF1E38" }, text: visa.map(v => `£${v.uk_fee_gbp} (+${v.markup_pct}%)`), textposition: "outside" },
+      { type: "bar", orientation: "h", name: "Real Admin Cost (£)", y: visa.map(v => v.visa_product), x: visa.map(v => v.unit_processing_cost_gbp), marker: { color: "#8B949E" } },
+    ], { ...DARK_LAYOUT, barmode: "group", xaxis: { ...DARK_LAYOUT.xaxis, range: [0, 4600], title: "GBP Per Visa" }, margin: { l: 205, r: 30, t: 16, b: 44 }, legend: { orientation: "h", y: 1.08 } }, { responsive: true });
+
+    const mono = [...D.monopolies].sort((a, b) => a.exploitation_index - b.exploitation_index);
+    Plotly.react("chart-mono", [{
+      type: "bar", orientation: "h", y: mono.map(m => m.monopoly_name), x: mono.map(m => m.exploitation_index),
+      text: mono.map(m => `${m.exploitation_index}/100 | +${m.effective_markup_pct}%`), textposition: "outside",
+      marker: { color: mono.map(m => m.exploitation_index >= 93 ? "#FF1E38" : (m.exploitation_index >= 90 ? "#FF5722" : "#FFB020")) },
+    }], { ...DARK_LAYOUT, xaxis: { ...DARK_LAYOUT.xaxis, range: [0, 128], title: "AI Monopoly Exploitation Index (0-100)" }, margin: { l: 250, r: 24, t: 16, b: 44 } }, { responsive: true });
+
+    document.getElementById("mono-table").innerHTML = `<thead><tr><th>Monopoly / Cartel</th><th>Lock-In</th><th>Markup %</th><th>Scale (£B)</th><th>How It Robs People</th></tr></thead><tbody>` +
+      D.monopolies.map(m => `<tr><td><strong>${m.monopoly_name}</strong></td><td style="color:#FF1E38;font-weight:800">${m.captive_lockin_score}/100</td><td style="color:#FFB020;font-weight:800">+${m.effective_markup_pct}%</td><td>£${m.scale_gbp_bn}B</td><td style="color:#C5CCD8">${m.plain_english_mechanism}</td></tr>`).join("") + `</tbody>`;
+
+    // TAB 5: Sewage, HS2 & Poverty
+    const sw = [...D.sewage_water].sort((a, b) => a.annual_sewage_spills - b.annual_sewage_spills);
+    Plotly.react("chart-sewage", [{
+      type: "bar", orientation: "h", y: sw.map(s => s.company), x: sw.map(s => s.annual_sewage_spills / 1000),
+      text: sw.map(s => `${(s.annual_sewage_spills/1000).toFixed(1)}k spills | £${s.net_debt_gbp_bn}B debt`), textposition: "outside",
+      marker: { color: sw.map(s => s.annual_sewage_spills >= 45000 ? "#FF1E38" : (s.annual_sewage_spills >= 30000 ? "#FF5722" : "#FFB020")) },
+    }], { ...DARK_LAYOUT, xaxis: { ...DARK_LAYOUT.xaxis, range: [0, 98], title: "Annual Raw Sewage Spills (Thousands)" }, margin: { l: 175, r: 24, t: 16, b: 44 } }, { responsive: true });
+
+    const hs = [...D.hs2_global].sort((a, b) => a.cost_per_mile_gbp_m - b.cost_per_mile_gbp_m);
+    Plotly.react("chart-hs2", [{
+      type: "bar", orientation: "h", y: hs.map(h => h.project), x: hs.map(h => h.cost_per_mile_gbp_m),
+      text: hs.map(h => h.country === "United Kingdom" ? "£733M/mi (£102.7B!)" : `£${h.cost_per_mile_gbp_m}M/mi`), textposition: "outside",
+      marker: { color: hs.map(h => h.country === "United Kingdom" ? "#FF1E38" : "#475569") },
+    }], { ...DARK_LAYOUT, xaxis: { ...DARK_LAYOUT.xaxis, range: [0, 960], title: "Cost Per Mile (£ Millions)" }, margin: { l: 230, r: 24, t: 16, b: 44 } }, { responsive: true });
+
+    document.getElementById("poverty-grid").innerHTML = D.poverty_exodus.map(p => `
+      <div class="horror-card"><div class="tag">${p.pillar} • ${p.headline_stat}</div><h4>${p.indicator}</h4><p>${p.plain_english_reality}</p></div>
+    `).join("");
+
+    // TAB 6: Racism, NHS & Councils
+    Plotly.react("chart-hate", [
+      { type: "scatter", mode: "lines+markers", name: "Total Hate Crimes (k)", x: D.macro_timeseries.map(r => r.year), y: D.macro_timeseries.map(r => r.total_hate_crimes_k), line: { color: "#FFB020", width: 3 } },
+      { type: "scatter", mode: "lines+markers", name: "Race Hate Crimes — Record 107.9k (+9%)", x: D.macro_timeseries.map(r => r.year), y: D.macro_timeseries.map(r => r.race_hate_crimes_k), fill: "tozeroy", fillcolor: "rgba(255,30,56,0.18)", line: { color: "#FF1E38", width: 3.5 } },
+    ], { ...DARK_LAYOUT, margin: { l: 60, r: 20, t: 16, b: 44 }, yaxis: { ...DARK_LAYOUT.yaxis, title: "Recorded Offences (Thousands)" }, legend: { orientation: "h", y: 1.08 } }, { responsive: true });
+
+    const cn = [...D.councils].sort((a, b) => a.total_debt_gbp_m - b.total_debt_gbp_m);
+    Plotly.react("chart-councils", [{
+      type: "bar", orientation: "h", y: cn.map(c => c.council), x: cn.map(c => c.total_debt_gbp_m / 1000),
+      text: cn.map(c => `£${(c.total_debt_gbp_m / 1000).toFixed(2)}B | ${c.bankruptcy_status}`), textposition: "outside", marker: { color: "#FF1E38" },
+    }], { ...DARK_LAYOUT, xaxis: { ...DARK_LAYOUT.xaxis, range: [0, 4.9], title: "Total Council Debt (£ Billions)" }, margin: { l: 175, r: 24, t: 16, b: 44 } }, { responsive: true });
+
+    document.getElementById("hate-table").innerHTML = `<thead><tr><th>Hate Crime Strand</th><th>YE Mar 2026</th><th>YoY Change</th><th>Share %</th><th>Reality</th></tr></thead><tbody>` +
+      D.hate_crimes.map(h => `<tr><td><strong>${h.strand}</strong></td><td style="color:#FF1E38;font-weight:800">${h.offences_ye_mar_2026.toLocaleString()}</td><td style="color:${h.yoy_change_pct > 0 ? '#FF1E38' : '#FFB020'};font-weight:800">${h.yoy_change_pct > 0 ? '+' : ''}${h.yoy_change_pct}%</td><td>${h.share_of_total_pct}%</td><td style="color:#C5CCD8">${h.brutal_reality}</td></tr>`).join("") + `</tbody>`;
+
+    // TAB 7: Interactive Lie Detector
+    const lieSel = document.getElementById("lie-select");
+    D.lie_detector.forEach((l, i) => {
+      const opt = document.createElement("option");
+      opt.value = i;
+      opt.textContent = `Lie #${l.lie_id}: "${l.brochure_lie}"`;
+      lieSel.appendChild(opt);
+    });
+    function renderLieSpotlight() {
+      const l = D.lie_detector[Number(lieSel.value)];
+      document.getElementById("lie-spotlight").innerHTML = `
+        <div style="color:#9BA4B5;font-size:0.84rem;">WHAT AGENTS &amp; BROCHURES TELL YOU:</div>
+        <div style="font-size:1.12rem;font-weight:800;color:#fff;margin:4px 0 10px;">"${l.brochure_lie}"</div>
+        <div class="verdict" style="font-size:1.05rem;padding:8px;margin-bottom:10px;">🚨 DEBUNKED: ${l.debunked_stamp}</div>
+        <div style="color:#F4F6FA;font-size:0.95rem;margin-bottom:6px;">${l.official_receipt}</div>
+        <div style="color:#FFB020;font-size:0.80rem;font-weight:700;">Official Source: ${l.source}</div>`;
+    }
+    lieSel.addEventListener("change", renderLieSpotlight);
+    renderLieSpotlight();
+    document.getElementById("lies-grid").innerHTML = D.lie_detector.map(l => `
+      <div class="horror-card"><div class="tag">LIE #${l.lie_id} • ${l.debunked_stamp}</div><h4>"${l.brochure_lie}"</h4><p>${l.official_receipt}</p></div>
+    `).join("");
+
+    // TAB 8: UK Misery Map & Master AI Collapse Index
+    Plotly.react("chart-map", [{
+      type: "scattergeo", mode: "markers+text",
+      lat: D.misery_map.map(m => m.lat), lon: D.misery_map.map(m => m.lon),
+      text: D.misery_map.map(m => `${m.city} (${m.misery_score})`),
+      textposition: "top right",
+      textfont: { color: "#F4F6FA", size: 10 },
+      marker: {
+        size: D.misery_map.map(m => m.upfront_rent_gbp / 550 + 10),
+        color: D.misery_map.map(m => m.misery_score),
+        colorscale: [[0, "#FFB020"], [0.5, "#FF5722"], [1, "#FF1E38"]],
+        line: { color: "#fff", width: 1.2 },
+      },
+      hovertemplate: "<b>%{text}</b><br>%{customdata}<extra></extra>",
+      customdata: D.misery_map.map(m => `Upfront Cash Rent: £${m.upfront_rent_gbp.toLocaleString()}<br>Council: ${m.council_crisis}<br>Uni: ${m.uni_crisis}<br>${m.misery_summary}`),
+    }], {
+      paper_bgcolor: "#0E1117", plot_bgcolor: "#0E1117", font: { color: "#F4F6FA" }, margin: { l: 0, r: 0, t: 10, b: 10 },
+      geo: { scope: "europe", center: { lat: 54.0, lon: -2.2 }, projection: { scale: 6.2 }, bgcolor: "#0E1117", landcolor: "#161B26", countrycolor: "#FF1E38", coastlinecolor: "#4A1A26", showocean: true, oceancolor: "#07080B" },
+    }, { responsive: true });
+
+    const ciHist = D.collapse_index.filter(r => !r.is_forecast);
+    const ciFut = [ciHist[ciHist.length - 1], ...D.collapse_index.filter(r => r.is_forecast)];
+    Plotly.react("chart-ci", [
+      { type: "scatter", mode: "lines+markers", name: "Observed UK Collapse Score (2016–2026)", x: ciHist.map(r => r.year), y: ciHist.map(r => r.uk_collapse_score_0_100), fill: "tozeroy", fillcolor: "rgba(255,30,56,0.18)", line: { color: "#FF1E38", width: 3.5 } },
+      { type: "scatter", mode: "lines+markers", name: "AI 2030 Trajectory (98.0/100)", x: ciFut.map(r => r.year), y: ciFut.map(r => r.uk_collapse_score_0_100), line: { color: "#F4F6FA", width: 3, dash: "dash" } },
+    ], { ...DARK_LAYOUT, margin: { l: 55, r: 20, t: 20, b: 44 }, yaxis: { ...DARK_LAYOUT.yaxis, range: [15, 105], title: "Master AI Collapse Score (0-100)" }, legend: { orientation: "h", y: 1.08 } }, { responsive: true });
+
+    document.getElementById("map-table").innerHTML = `<thead><tr><th>City</th><th>Misery Score</th><th>Upfront Cash Rent</th><th>Council Crisis</th><th>University Crisis</th></tr></thead><tbody>` +
+      D.misery_map.map(m => `<tr><td><strong>${m.city}</strong></td><td style="color:#FF1E38;font-weight:800">${m.misery_score}/100</td><td style="color:#FFB020;font-weight:700">£${m.upfront_rent_gbp.toLocaleString()}</td><td>${m.council_crisis}</td><td>${m.uni_crisis}</td></tr>`).join("") + `</tbody>`;
+
+    // TAB 9: Forecast + Monte Carlo + 10 Horrors
+    function renderForecast() {
+      const m = document.getElementById("fc-select").value;
+      const sub = D.forecast_2030.filter(r => r.metric === m).sort((a, b) => a.year - b.year);
+      const hist = sub.filter(r => !r.is_forecast);
+      const fut = [hist[hist.length - 1], ...sub.filter(r => r.is_forecast)];
+      Plotly.react("chart-fc", [
+        { type: "scatter", mode: "lines+markers", name: "Observed (2016–2026)", x: hist.map(r => r.year), y: hist.map(r => r.value), line: { color: "#FF1E38", width: 3.5 } },
+        { type: "scatter", mode: "lines+markers", name: "AI 2030 Projection", x: fut.map(r => r.year), y: fut.map(r => r.value), line: { color: "#F4F6FA", width: 3, dash: "dash" } },
+        { type: "scatter", mode: "lines", name: "90% Forecast Band", x: [...fut.map(r => r.year), ...[...fut].reverse().map(r => r.year)], y: [...fut.map(r => r.upper_90), ...[...fut].reverse().map(r => r.lower_90)], fill: "toself", fillcolor: "rgba(255,30,56,0.22)", line: { color: "transparent" } },
+      ], { ...DARK_LAYOUT, margin: { l: 60, r: 24, t: 16, b: 44 }, legend: { orientation: "h", y: 1.08 } }, { responsive: true });
+    }
+    document.getElementById("fc-select").addEventListener("change", renderForecast);
+    renderForecast();
+
+    const mcs = D.monte_carlo.scenarios;
+    Plotly.react("chart-mc", [
+      { type: "bar", name: "Direct UK University Loss (£B)", x: mcs.map(s => s.scenario_name.split(":")[0]), y: mcs.map(s => s.cum_4yr_uni_loss_median_gbp_bn), marker: { color: "#FFB020" }, text: mcs.map(s => `£${s.cum_4yr_uni_loss_median_gbp_bn}B`), textposition: "outside" },
+      { type: "bar", name: "Total UK GDP Destroyed (£B)", x: mcs.map(s => s.scenario_name.split(":")[0]), y: mcs.map(s => s.cum_4yr_uk_gdp_destroyed_median_gbp_bn), marker: { color: "#FF1E38" }, text: mcs.map(s => `£${s.cum_4yr_uk_gdp_destroyed_median_gbp_bn}B`), textposition: "outside" },
+    ], { ...DARK_LAYOUT, barmode: "group", margin: { l: 60, r: 20, t: 24, b: 70 }, yaxis: { ...DARK_LAYOUT.yaxis, title: "4-Year Cumulative Loss (£ Billions)" }, legend: { orientation: "h", y: 1.10 } }, { responsive: true });
+
+    document.getElementById("horror-grid").innerHTML = D.hidden_horrors.map(h => `
+      <div class="horror-card"><div class="tag">#${h.rank} • ${h.pillar} • ${h.shock_metric}</div><h4>${h.trap_name}</h4><p>${h.plain_english_truth}</p></div>
+    `).join("");
+
+    // TAB 10: Raw Official Files + Verified Sources Registry
+    const REPO_BASE = "https://github.com/sandeeprai-ai/how-uk-scams-international-students/blob/main/";
+    document.getElementById("raw-table").innerHTML = `<thead><tr><th>Raw Official File in data/raw/</th><th>UK Agency</th><th>Size</th><th>Original GOV.UK / ONS Page</th><th>What It Proves</th></tr></thead><tbody>` +
+      D.raw_provenance.map(r => `<tr>
+        <td><a class="src-link" href="${REPO_BASE}data/raw/${r.filename}" target="_blank" rel="noopener">${r.filename}</a></td>
+        <td>${r.agency}</td>
+        <td>${(r.bytes/1024).toFixed(1)} KB</td>
+        <td><a class="src-link" href="${r.source_page}" target="_blank" rel="noopener">Official Source ↗</a></td>
+        <td style="color:#C5CCD8">${r.what_it_proves}</td>
+      </tr>`).join("") + `</tbody>`;
+
+    document.getElementById("src-table").innerHTML = `<thead><tr><th>Official Metric / Claim</th><th>UK Government / Audit Agency</th><th>Verified Official Website (HTTP 200)</th><th>Repo File</th><th>How Anyone Can Verify This Exact Report</th></tr></thead><tbody>` +
+      D.official_sources.map(s => `<tr>
+        <td><strong>${s.claim_or_metric}</strong></td>
+        <td>${s.official_agency}</td>
+        <td><a class="src-link" href="${s.official_url}" target="_blank" rel="noopener">Open Official Portal ↗</a></td>
+        <td><a class="src-link" href="${REPO_BASE}${s.repo_dataset_path}" target="_blank" rel="noopener">${s.repo_dataset_path.split("/").pop()}</a></td>
+        <td style="color:#C5CCD8">${s.how_to_verify}</td>
+      </tr>`).join("") + `</tbody>`;
+  </script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "national_debt_base_gbp": 3058300000000,
+  "national_debt_gbp_per_sec": 3646.63,
+  "student_debt_base_gbp": 294600000000,
+  "student_debt_gbp_per_sec": 634.2,
+  "agent_kickbacks_gbp_per_sec": 16.49,
+  "race_hate_crimes_per_day": 295.7,
+  "minutes_between_race_hate_crimes": 4.87,
+  "minutes_between_any_hate_crime": 3.58,
+  "shoplifting_offences_per_hour": 58.9,
+  "summary_2030": {
+    "national_debt_gbp_tn": {
+      "label": "UK National Debt (\u00a3 Trillions)",
+      "val_2016": 1.65,
+      "val_2026": 3.06,
+      "forecast_2030": 3.49,
+      "change_2016_to_2030_pct": 111.2
+    },
+    "student_loan_debt_gbp_bn": {
+      "label": "Student Loan Debt Mountain (\u00a3 Billions)",
+      "val_2016": 89.3,
+      "val_2026": 294.6,
+      "forecast_2030": 358.35,
+      "change_2016_to_2030_pct": 301.3
+    },
+    "avg_uk_private_rent_monthly_gbp": {
+      "label": "Average UK Monthly Rent (\u00a3)",
+      "val_2016": 860.0,
+      "val_2026": 1365.0,
+      "forecast_2030": 1562.52,
+      "change_2016_to_2030_pct": 81.7
+    },
+    "apps_per_grad_job": {
+      "label": "Applications Per Graduate Job",
+      "val_2016": 48.0,
+      "val_2026": 140.0,
+      "forecast_2030": 169.86,
+      "change_2016_to_2030_pct": 253.9
+    },
+    "race_hate_crimes_k": {
+      "label": "Police-Recorded Race Hate Crimes (Thousands)",
+      "val_2016": 62.69,
+      "val_2026": 107.93,
+      "forecast_2030": 115.02,
+      "change_2016_to_2030_pct": 83.5
+    },
+    "homeless_households_temp_k": {
+      "label": "Homeless Households in Temp Housing (Thousands)",
+      "val_2016": 75.7,
+      "val_2026": 134.8,
+      "forecast_2030": 156.07,
+      "change_2016_to_2030_pct": 106.2
+    },
+    "water_sector_debt_gbp_bn": {
+      "label": "Water Monopoly Debt (\u00a3 Billions)",
+      "val_2016": 46.0,
+      "val_2026": 76.3,
+      "forecast_2030": 85.43,
+      "change_2016_to_2030_pct": 85.7
+    },
+    "ofs_high_risk_universities": {
+      "label": "Universities at OfS Failure Risk (#)",
+      "val_2016": 12.0,
+      "val_2026": 73.0,
+      "forecast_2030": 100.01,
+      "change_2016_to_2030_pct": 733.5
+    },
+    "intl_student_visas_k": {
+      "label": "International Student Visas (Thousands)",
+      "val_2016": 209.0,
+      "val_2022_peak": 486.0,
+      "val_2026": 331.0,
+      "forecast_2030": 237.1,
+      "crash_from_2022_peak_to_2030_pct": -51.2
+    }
+  }
+}

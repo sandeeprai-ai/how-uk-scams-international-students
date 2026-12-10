@@ -1,0 +1,44 @@
+{
+  "avg_advertised_outcome_pct": 90.4,
+  "avg_real_skilled_visa_rate_pct": 13.3,
+  "avg_marketing_lie_gap_pct": 77.1,
+  "unis_below_85pct_completion_cliff": 42,
+  "unis_extreme_danger_below_80pct": 17,
+  "worst_5_bs_offenders": [
+    {
+      "bs_rank": 1,
+      "short_name": "BNU",
+      "marketing_bs_gap_pct": 80.5,
+      "agent_commission_spend_gbp_m": 9.8,
+      "marketing_bs_index": 89.4
+    },
+    {
+      "bs_rank": 2,
+      "short_name": "Bedfordshire",
+      "marketing_bs_gap_pct": 79.6,
+      "agent_commission_spend_gbp_m": 14.8,
+      "marketing_bs_index": 82.8
+    },
+    {
+      "bs_rank": 3,
+      "short_name": "Greenwich",
+      "marketing_bs_gap_pct": 79.2,
+      "agent_commission_spend_gbp_m": 28.7,
+      "marketing_bs_index": 77.2
+    },
+    {
+      "bs_rank": 4,
+      "short_name": "Sunderland",
+      "marketing_bs_gap_pct": 81.0,
+      "agent_commission_spend_gbp_m": 16.4,
+      "marketing_bs_index": 77.0
+    },
+    {
+      "bs_rank": 5,
+      "short_name": "Wolverhampton",
+      "marketing_bs_gap_pct": 78.5,
+      "agent_commission_spend_gbp_m": 12.1,
+      "marketing_bs_index": 76.0
+    }
+  ]
+}

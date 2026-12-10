@@ -1,0 +1,46 @@
+university,short_name,city,tier,advertised_grad_outcome_pct,estimated_skilled_visa_rate_pct,marketing_bs_gap_pct,agent_commission_spend_gbp_m,agent_kickback_pct_of_intl_fee,intl_completion_rate_pct,bnu_revocation_danger_flag,marketing_bs_index,collapse_risk_score,regulatory_status,bs_rank
+Buckinghamshire New University,BNU,High Wycombe,Post-92 High-Risk,91.0,10.5,80.5,9.8,22.0,73.0,REVOKED (BELOW 85% CLIFF),89.4,93.5,LICENCE REVOKED (Dec 2026),1
+University of Bedfordshire,Bedfordshire,Luton,Post-92 High-Risk,89.0,9.4,79.6,14.8,22.4,76.4,EXTREME DANGER (<80% COMPLETION),82.8,86.9,OFS HIGH-RISK EXPOSURE,2
+University of Greenwich,Greenwich,London,London Exposed,91.0,11.8,79.2,28.7,21.9,78.9,EXTREME DANGER (<80% COMPLETION),77.2,51.5,£28.7M AGENT KICKBACKS / MERGER,3
+University of Sunderland,Sunderland,Sunderland,Post-92 High-Risk,91.0,10.0,81.0,16.4,18.8,77.9,EXTREME DANGER (<80% COMPLETION),77.0,39.3,EXTREME FOREIGN-FEE ADDICTION,4
+University of Wolverhampton,Wolverhampton,Wolverhampton,Post-92 High-Risk,88.0,9.5,78.5,12.1,19.6,76.8,EXTREME DANGER (<80% COMPLETION),76.0,88.1,ACUTE DEFICIT & COURSE CUTS,5
+Teesside University,Teesside,Middlesbrough,Post-92 High-Risk,91.0,9.8,81.2,17.9,18.3,78.5,EXTREME DANGER (<80% COMPLETION),75.6,76.4,FOREIGN VISA SHOCK EXPOSURE,6
+University of Chester,Chester,Chester,Post-92 High-Risk,90.0,9.9,80.1,11.2,19.9,79.0,EXTREME DANGER (<80% COMPLETION),75.4,83.8,OFS WATCH / STAFF CUTS,7
+University of East London,UEL,London,London Exposed,90.0,10.2,79.8,19.6,18.1,77.1,EXTREME DANGER (<80% COMPLETION),75.3,84.5,OFS WATCH / HIGH EXPOSURE,8
+University of Bradford,Bradford,Bradford,Post-92 High-Risk,90.0,10.6,79.4,11.9,20.0,78.8,EXTREME DANGER (<80% COMPLETION),74.8,83.4,40% OVERSEAS DEPENDENCE,9
+London Metropolitan University,London Met,London,London Exposed,87.0,10.4,76.6,8.9,20.0,76.2,EXTREME DANGER (<80% COMPLETION),74.4,73.1,HISTORIC COMPLIANCE RISK,10
+University of West of Scotland,UWS,Paisley,Scottish Crisis,89.0,10.1,78.9,14.1,18.9,77.6,EXTREME DANGER (<80% COMPLETION),74.2,82.5,SCOTTISH SECTOR DISTRESS,11
+University of Roehampton,Roehampton,London,London Exposed,89.0,10.8,78.2,11.3,19.3,77.8,EXTREME DANGER (<80% COMPLETION),73.3,88.0,ACUTE LIQUIDITY STRESS,12
+De Montfort University,DMU,Leicester,Post-92 High-Risk,90.0,11.0,79.0,15.2,17.7,78.2,EXTREME DANGER (<80% COMPLETION),71.5,84.7,DEFICIT & COURSE AXING,13
+University of Hertfordshire,Hertfordshire,Hatfield,Post-92 High-Risk,93.0,11.4,81.6,25.4,15.7,79.2,EXTREME DANGER (<80% COMPLETION),71.0,71.0,EXTREME FOREIGN-FEE ADDICTION,14
+University of Central Lancashire,UCLan,Preston,Post-92 High-Risk,91.0,11.3,79.7,13.4,17.6,80.7,BREACHING 85% HOME OFFICE CLIFF,68.3,76.4,COST-CUTTING PROGRAMME,15
+University of Salford,Salford,Manchester,Post-92 High-Risk,91.0,12.1,78.9,15.1,17.6,80.2,BREACHING 85% HOME OFFICE CLIFF,67.8,61.4,RESTRUCTURING / VISA HIT,16
+Middlesex University,Middlesex,London,London Exposed,88.0,11.2,76.8,13.9,17.6,78.4,EXTREME DANGER (<80% COMPLETION),67.3,82.0,LONDON COST & VISA CRUNCH,17
+Birmingham City University,BCU,Birmingham,Post-92 High-Risk,91.0,11.7,79.3,14.2,16.6,80.9,BREACHING 85% HOME OFFICE CLIFF,65.8,32.0,BANKRUPT CITY + HIGH DEBT,18
+University of Huddersfield,Huddersfield,Huddersfield,Post-92 High-Risk,92.0,11.9,80.1,9.8,16.7,81.8,BREACHING 85% HOME OFFICE CLIFF,65.8,62.5,~200 JOBS SLASHED,19
+Anglia Ruskin University,ARU,Cambridge,Post-92 High-Risk,92.0,13.0,79.0,15.6,16.7,81.4,BREACHING 85% HOME OFFICE CLIFF,64.6,32.0,SQUEEZED MARGINS,20
+Sheffield Hallam University,Sheffield Hallam,Sheffield,Post-92 High-Risk,92.0,12.2,79.8,13.5,15.2,81.0,BREACHING 85% HOME OFFICE CLIFF,64.2,79.8,MASS REDUNDANCIES & STRIKES,21
+University of Portsmouth,Portsmouth,Portsmouth,Post-92 High-Risk,92.0,12.7,79.3,15.0,16.0,81.7,BREACHING 85% HOME OFFICE CLIFF,63.5,32.0,33% FOREIGN FEE EXPOSURE,22
+Liverpool John Moores Univ.,LJMU,Liverpool,Post-92 High-Risk,91.0,12.0,79.0,8.9,16.4,82.1,BREACHING 85% HOME OFFICE CLIFF,63.0,32.0,STRUCTURAL COST SQUEEZE,23
+"Birkbeck, University of London",Birkbeck,London,London Exposed,87.0,13.5,73.5,4.9,16.8,78.0,EXTREME DANGER (<80% COMPLETION),61.3,86.2,ACUTE DEFICIT & JOB CUTS,24
+Leeds Beckett University,Leeds Beckett,Leeds,Post-92 High-Risk,91.0,12.4,78.6,8.7,15.9,82.5,BREACHING 85% HOME OFFICE CLIFF,60.8,32.0,DOMESTIC FEE EROSION,25
+Coventry University,Coventry,Coventry,Post-92 High-Risk,92.0,12.8,79.2,24.6,12.4,80.1,BREACHING 85% HOME OFFICE CLIFF,60.4,88.6,£59M DEFICIT / £95M AXE,26
+Kingston University,Kingston,London,London Exposed,90.0,12.9,77.1,10.8,15.9,81.6,BREACHING 85% HOME OFFICE CLIFF,59.8,39.2,COURSE & STAFF SQUEEZE,27
+University of Lincoln,Lincoln,Lincoln,Mid-Tier Squeezed,90.0,12.6,77.4,7.8,16.3,82.9,BREACHING 85% HOME OFFICE CLIFF,58.8,77.8,220+ STAFF CUT TARGET,28
+University of Plymouth,Plymouth,Plymouth,Mid-Tier Squeezed,91.0,12.8,78.2,7.4,15.2,82.8,BREACHING 85% HOME OFFICE CLIFF,58.6,57.4,DEFICIT & HIRING FREEZE,29
+Northumbria University,Northumbria,Newcastle,Mid-Tier Squeezed,92.0,13.4,78.6,18.8,14.8,83.1,BREACHING 85% HOME OFFICE CLIFF,58.1,32.0,HEAVY OVERSEAS RELIANCE,30
+University of Brighton,Brighton,Brighton,Post-92 High-Risk,88.0,12.5,75.5,8.2,15.3,81.5,BREACHING 85% HOME OFFICE CLIFF,56.4,80.5,MASS LAYOFFS & STRIKES,31
+Nottingham Trent University,NTU,Nottingham,Mid-Tier Squeezed,93.0,14.2,78.8,13.6,14.1,84.0,BREACHING 85% HOME OFFICE CLIFF,55.9,32.0,BANKRUPT CITY + COST FREEZE,32
+University of Westminster,Westminster,London,London Exposed,89.0,13.8,75.2,14.9,15.3,81.9,BREACHING 85% HOME OFFICE CLIFF,55.2,32.0,HIGH LONDON OVERHEAD,33
+"Goldsmiths, University of London",Goldsmiths,London,London Exposed,86.0,14.0,72.0,7.6,16.0,79.5,EXTREME DANGER (<80% COMPLETION),55.0,90.1,MASS LAYOFFS (>20% STAFF),34
+Manchester Metropolitan Univ.,MMU,Manchester,Mid-Tier Squeezed,92.0,14.6,77.4,12.8,14.0,84.3,BREACHING 85% HOME OFFICE CLIFF,52.9,32.0,MARGIN COMPRESSION,35
+Oxford Brookes University,Oxford Brookes,Oxford,Post-92 High-Risk,91.0,14.8,76.2,9.6,14.2,83.4,BREACHING 85% HOME OFFICE CLIFF,52.7,78.7,DEPARTMENT CLOSURES,36
+University of Kent,Kent,Canterbury,Mid-Tier Squeezed,88.0,15.2,72.8,8.9,15.8,83.2,BREACHING 85% HOME OFFICE CLIFF,49.9,79.7,FORCED SURVIVAL MERGER,37
+University of Dundee,Dundee,Dundee,Scottish Crisis,90.0,17.5,72.5,11.4,14.6,82.4,BREACHING 85% HOME OFFICE CLIFF,48.8,93.5,EMERGENCY BAILOUT (£62M),38
+SOAS University of London,SOAS,London,London Exposed,88.0,15.6,72.4,6.8,14.8,82.6,BREACHING 85% HOME OFFICE CLIFF,48.6,75.9,CHRONIC FINANCIAL STRAIN,39
+University of East Anglia,UEA,Norwich,Mid-Tier Squeezed,90.0,16.5,73.5,10.2,14.4,84.1,BREACHING 85% HOME OFFICE CLIFF,47.3,80.0,CHRONIC STRUCTURAL DEFICIT,40
+University of Aberdeen,Aberdeen,Aberdeen,Scottish Crisis,91.0,18.0,73.0,9.5,13.1,84.8,BREACHING 85% HOME OFFICE CLIFF,43.3,75.2,£10M+ EMERGENCY CUTS,41
+University of Sussex,Sussex,Brighton,Mid-Tier Squeezed,89.0,17.8,71.2,14.1,11.9,84.5,BREACHING 85% HOME OFFICE CLIFF,38.9,76.9,MAJOR RESTRUCTURING,42
+Newcastle University,Newcastle,Newcastle,Russell Group Cutting,94.0,23.5,70.5,15.8,9.1,89.2,SQUEEZED / ON WATCH,28.0,56.4,300 JOBS AT RISK,43
+University of York,York,York,Russell Group Cutting,93.0,22.4,70.6,14.5,9.1,88.0,SQUEEZED / ON WATCH,28.0,68.7,DEFICIT & SEVERANCE DRIVE,44
+Cardiff University,Cardiff,Cardiff,Russell Group Cutting,93.0,24.0,69.0,16.2,9.0,88.5,SQUEEZED / ON WATCH,28.0,58.5,400 JOBS & DEPTS AXED,45

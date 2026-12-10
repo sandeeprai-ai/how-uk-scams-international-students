@@ -1,0 +1,17 @@
+city,lat,lon,misery_score,upfront_rent_gbp,council_crisis,uni_crisis,misery_summary
+London,51.5074,-0.1278,96.5,16560,Croydon x3 / Havering EFS,Goldsmiths / Greenwich / UEL / Birkbeck / Roehampton,"£16.5k upfront cash rent, Thames Water £19.8B debt, phone snatching capital & 6 struggling unis."
+High Wycombe,51.6287,-0.7482,95.0,5340,Buckinghamshire Squeeze,BNU LICENCE REVOKED (Dec 2026),"Ground zero of UK higher-ed collapse: BNU stripped of Home Office sponsor licence Dec 3, 2026."
+Birmingham,52.4862,-1.8904,93.8,5040,"BANKRUPT (Section 114, £3.2B debt)",BCU / Wolverhampton Acute Cuts,"Europe's largest council went broke, hiked tax ~21%, slashed services + Severn Trent sewage."
+Coventry,52.4068,-1.5197,91.5,4740,Severe Budget Squeeze,Coventry Uni £59M Deficit / £95M Axe,Massive university layoffs + 42% foreign-fee exposure in a struggling Midlands economy.
+Woking,51.3168,-0.56,90.8,6200,BANKRUPT (£2.0B Debt Disaster),London-Fringe Commuter Squeeze,Tiny town racked up £2 BILLION debt — worst per-capita council collapse in British history.
+Dundee,56.462,-2.9707,90.2,4260,Scottish Local Cuts,Dundee Uni £62M Emergency Bailout,Liquidity meltdown forced emergency £62M bailout & 600+ job losses; tiny local visa job pool.
+Nottingham,52.9548,-1.1581,89.4,4800,"BANKRUPT (Section 114, £1.1B debt)",NTU Cost Freeze & Cuts,Bankrupt city slashing libraries & youth centres while student rents climb.
+Manchester,53.4808,-2.2426,87.9,5640,Social Care & Housing Crisis,Salford / MMU Margin Crunch,United Utilities #1 worst sewage dumper (68k spills) + surging PBSA rents & 140:1 job wall.
+Cardiff,51.4816,-3.1791,87.2,4860,Welsh Funding Squeeze,Cardiff Uni Axing 400 Staff & Depts,Russell Group flagship closing whole departments + Welsh Water 44k sewage spills.
+Bristol,51.4545,-2.5879,86.5,6300,Severe Housing Emergency,Acute Student Rent Crisis,52% of entry-level grad pay eaten by rent alone + chronic flat shortages.
+Canterbury,51.2802,1.0789,86.1,5100,South East Pressures,Univ. of Kent Forced Merger,Kent forced to merge with Greenwich + Southern Water 53% bill hikes & coastal sewage.
+Sheffield,53.3811,-1.4701,85.4,4500,Budget Cuts,Sheffield Hallam 130+ Redundancies,"Strikes, layoffs & Yorkshire Water 56,200 raw sewage spills."
+Newcastle,54.9783,-1.6178,84.8,4560,North East Underfunding,Newcastle Uni 300 Jobs at Risk,Mass cuts at Russell Group uni + low regional salaries vs £38.7k visa wall.
+Leeds,53.8008,-1.5491,84.2,4980,Bradford Neighbour Bailout,Leeds Beckett / Bradford Cuts,"Damp student housing, Yorkshire Water sewage & Bradford emergency council bailout."
+Edinburgh,55.9533,-3.1883,83.6,6120,Housing Emergency Declared,Scottish HE Funding Freeze,Declared formal housing emergency; students forced into hostels & bidding wars.
+Liverpool,53.4084,-2.9916,83.0,4620,Historic Spending Controls,LJMU Structural Deficit,Severe deprivation pockets + United Utilities sewage + weak sponsored graduate hiring.

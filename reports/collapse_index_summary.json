@@ -1,0 +1,21 @@
+{
+  "n_pillars_combined": 9,
+  "pca_pc1_explained_variance_pct": 96.4,
+  "score_2016": 22.0,
+  "score_2022": 57.4,
+  "score_2026": 80.9,
+  "score_2030_forecast": 98.0,
+  "stage_2026": "ACUTE STRUCTURAL CRISIS",
+  "stage_2030": "SYSTEMIC COLLAPSE / FAILED ECONOMIC MODEL",
+  "pc1_loadings": {
+    "national_debt_gbp_tn": 0.3388,
+    "student_loan_debt_gbp_bn": 0.3391,
+    "avg_uk_private_rent_monthly_gbp": 0.3356,
+    "apps_per_grad_job": 0.3381,
+    "race_hate_crimes_k": 0.3241,
+    "homeless_households_temp_k": 0.337,
+    "water_sector_debt_gbp_bn": 0.3392,
+    "ofs_high_risk_universities": 0.3313,
+    "nhs_waiting_list_millions": 0.3159
+  }
+}

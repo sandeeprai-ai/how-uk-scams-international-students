@@ -1,0 +1,13 @@
+{
+  "n_monopolies_audited": 8,
+  "pca_explained_variance_pct": [
+    60.1,
+    32.7
+  ],
+  "total_monopoly_extraction_and_debt_scale_gbp_bn": 118.02,
+  "avg_captive_lockin_score": 91.1,
+  "peak_government_visa_markup_pct": 751.8,
+  "peak_outsourced_priority_markup_pct": 1949.2,
+  "total_visa_profit_across_student_to_ilr_gbp": 5788,
+  "total_upfront_cash_student_to_ilr_gbp": 14995
+}

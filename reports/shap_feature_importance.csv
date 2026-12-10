@@ -1,0 +1,10 @@
+feature,plain_label,mean_abs_shap,importance_share_pct
+operating_margin_pct,Operating Deficit / Loss Margin (%),1.2153571,33.2
+liquidity_days,Cash Days Left Before Running Dry,1.097804,30.0
+jobs_at_risk_or_cut,Staff Redundancies & Cuts (#),0.82192016,22.5
+intl_fee_dependency_pct,Addiction to Foreign Student Fees (%),0.20702559,5.7
+intl_completion_rate_pct,Foreign Student Dropout / Completion Cliff (%),0.15540436,4.2
+borrowing_to_income_pct,Debt Burden vs Total Income (%),0.062485542,1.7
+agent_commission_spend_gbp_m,Secret Overseas Agent Kickbacks (£M),0.060580604,1.7
+marketing_bs_gap_pct,Fake Job Promise Gap (%),0.02018909,0.6
+staff_cost_ratio_pct,Bloated Payroll Cost Ratio (%),0.019677147,0.5

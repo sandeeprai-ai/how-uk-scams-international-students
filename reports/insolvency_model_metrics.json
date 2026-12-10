@@ -1,0 +1,46 @@
+{
+  "cv_folds": 5,
+  "n_universities": 45,
+  "xgb_oof_roc_auc": 0.9225,
+  "lgb_oof_roc_auc": 0.9973,
+  "rf_oof_roc_auc": 0.9759,
+  "ensemble_oof_roc_auc": 0.9893,
+  "ensemble_brier_score": 0.0422,
+  "high_risk_count_ge_70": 27,
+  "below_home_office_85_cliff_count": 42,
+  "total_agent_kickbacks_sample_gbp_m": 593.8,
+  "total_jobs_cut_sample": 7972,
+  "total_loss_at_25pct_visa_crash_sample_gbp_m": 958.5,
+  "top_5_death_watch": [
+    {
+      "death_watch_rank": 1,
+      "short_name": "BNU",
+      "collapse_risk_score": 93.5,
+      "regulatory_status": "LICENCE REVOKED (Dec 2026)"
+    },
+    {
+      "death_watch_rank": 2,
+      "short_name": "Dundee",
+      "collapse_risk_score": 93.5,
+      "regulatory_status": "EMERGENCY BAILOUT (\u00a362M)"
+    },
+    {
+      "death_watch_rank": 3,
+      "short_name": "Goldsmiths",
+      "collapse_risk_score": 90.1,
+      "regulatory_status": "MASS LAYOFFS (>20% STAFF)"
+    },
+    {
+      "death_watch_rank": 4,
+      "short_name": "Coventry",
+      "collapse_risk_score": 88.6,
+      "regulatory_status": "\u00a359M DEFICIT / \u00a395M AXE"
+    },
+    {
+      "death_watch_rank": 5,
+      "short_name": "Wolverhampton",
+      "collapse_risk_score": 88.1,
+      "regulatory_status": "ACUTE DEFICIT & COURSE CUTS"
+    }
+  ]
+}

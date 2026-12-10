@@ -1,0 +1,209 @@
+{
+  "uk_universities_forensic.csv": {
+    "rows": 45,
+    "columns": [
+      "university",
+      "short_name",
+      "city",
+      "region",
+      "tier",
+      "total_income_gbp_m",
+      "intl_fee_income_gbp_m",
+      "operating_margin_pct",
+      "liquidity_days",
+      "staff_cost_ratio_pct",
+      "borrowing_to_income_pct",
+      "intl_completion_rate_pct",
+      "agent_commission_spend_gbp_m",
+      "intl_tuition_pg_gbp",
+      "advertised_grad_outcome_pct",
+      "estimated_skilled_visa_rate_pct",
+      "jobs_at_risk_or_cut",
+      "regulatory_status",
+      "distress_label",
+      "crisis_headline",
+      "intl_fee_dependency_pct",
+      "operating_deficit_gbp_m",
+      "marketing_bs_gap_pct",
+      "loss_at_25pct_visa_crash_gbp_m",
+      "loss_at_bnu_licence_kill_gbp_m"
+    ]
+  },
+  "uk_macro_doom_timeseries.csv": {
+    "rows": 11,
+    "columns": [
+      "year",
+      "national_debt_gbp_tn",
+      "debt_to_gdp_pct",
+      "student_loan_debt_gbp_bn",
+      "intl_student_visas_k",
+      "avg_uk_private_rent_monthly_gbp",
+      "apps_per_grad_job",
+      "nhs_waiting_list_millions",
+      "race_hate_crimes_k",
+      "total_hate_crimes_k",
+      "religious_hate_crimes_k",
+      "homeless_households_temp_k",
+      "shoplifting_offences_k",
+      "water_sector_debt_gbp_bn",
+      "ofs_high_risk_universities"
+    ]
+  },
+  "uk_visa_monopoly_markups.csv": {
+    "rows": 7,
+    "columns": [
+      "visa_product",
+      "uk_fee_gbp",
+      "unit_processing_cost_gbp",
+      "upfront_ihs_gbp",
+      "total_upfront_extraction_gbp",
+      "plain_english_scam",
+      "profit_per_applicant_gbp",
+      "markup_pct"
+    ]
+  },
+  "uk_monopolies_cartels.csv": {
+    "rows": 8,
+    "columns": [
+      "monopoly_name",
+      "category",
+      "captive_lockin_score",
+      "effective_markup_pct",
+      "scale_gbp_bn",
+      "exploitation_index",
+      "plain_english_mechanism"
+    ]
+  },
+  "uk_bankrupt_councils.csv": {
+    "rows": 10,
+    "columns": [
+      "council",
+      "region",
+      "bankruptcy_status",
+      "total_debt_gbp_m",
+      "crisis_gap_or_bailout_gbp_m",
+      "what_went_wrong"
+    ]
+  },
+  "uk_city_student_squeeze.csv": {
+    "rows": 12,
+    "columns": [
+      "city",
+      "monthly_student_rent_gbp",
+      "upfront_months_demanded",
+      "monthly_living_ex_rent_gbp",
+      "legal_20hr_monthly_net_gbp",
+      "grad_entry_salary_gbp",
+      "city_housing_crisis_note",
+      "upfront_cash_rent_trap_gbp",
+      "monthly_total_cost_gbp",
+      "monthly_student_cash_deficit_gbp",
+      "grad_monthly_net_pay_gbp",
+      "rent_to_grad_net_pay_pct"
+    ]
+  },
+  "uk_hate_crime_breakdown.csv": {
+    "rows": 7,
+    "columns": [
+      "strand",
+      "offences_ye_mar_2026",
+      "offences_prior_year",
+      "yoy_change_pct",
+      "share_of_total_pct",
+      "brutal_reality"
+    ]
+  },
+  "uk_hidden_horrors.csv": {
+    "rows": 10,
+    "columns": [
+      "rank",
+      "trap_name",
+      "pillar",
+      "shock_metric",
+      "plain_english_truth"
+    ]
+  },
+  "uk_country_victims.csv": {
+    "rows": 7,
+    "columns": [
+      "country",
+      "currency_code",
+      "currency_symbol",
+      "fx_per_gbp",
+      "fx_5yr_crash_pct",
+      "annual_students_k",
+      "annual_gbp_m_drained",
+      "typical_loan_apr_pct",
+      "median_3yr_loss_gbp",
+      "local_loss_label",
+      "plain_english_pain"
+    ]
+  },
+  "uk_sewage_and_water_shame.csv": {
+    "rows": 9,
+    "columns": [
+      "company",
+      "region",
+      "net_debt_gbp_bn",
+      "annual_sewage_spills",
+      "spill_hours_k",
+      "dry_day_spill_risk",
+      "bill_hike_5yr_pct",
+      "scandal_summary"
+    ]
+  },
+  "uk_hs2_global_humiliation.csv": {
+    "rows": 6,
+    "columns": [
+      "project",
+      "country",
+      "cost_per_mile_gbp_m",
+      "equivalent_140mi_cost_gbp_bn",
+      "delivery_status",
+      "humiliation_note"
+    ]
+  },
+  "uk_poverty_exodus_highstreet.csv": {
+    "rows": 8,
+    "columns": [
+      "indicator",
+      "pillar",
+      "numeric_val",
+      "headline_stat",
+      "plain_english_reality"
+    ]
+  },
+  "uk_agent_lie_detector.csv": {
+    "rows": 10,
+    "columns": [
+      "lie_id",
+      "brochure_lie",
+      "debunked_stamp",
+      "official_receipt",
+      "source"
+    ]
+  },
+  "uk_misery_map_geo.csv": {
+    "rows": 16,
+    "columns": [
+      "city",
+      "lat",
+      "lon",
+      "misery_score",
+      "upfront_rent_gbp",
+      "council_crisis",
+      "uni_crisis",
+      "misery_summary"
+    ]
+  },
+  "uk_official_sources_catalog.csv": {
+    "rows": 23,
+    "columns": [
+      "claim_or_metric",
+      "official_agency",
+      "official_url",
+      "repo_dataset_path",
+      "how_to_verify"
+    ]
+  }
+}

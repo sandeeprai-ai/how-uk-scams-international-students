@@ -1,0 +1,5 @@
+scenario_id,scenario_name,yr1_uni_loss_median_gbp_bn,cum_4yr_uni_loss_median_gbp_bn,cum_4yr_uni_loss_p90_gbp_bn,cum_4yr_uk_gdp_destroyed_median_gbp_bn,cum_4yr_uk_gdp_destroyed_p90_gbp_bn,median_revoked_or_failed_unis,p90_revoked_or_failed_unis,median_students_stranded,median_staff_jobs_wiped,description
+baseline_bleed,1. Current Bleeding Trajectory (-15% Visas),2.53,11.62,12.86,14.45,16.5,2,4,3640,20814,Current post-2024 visa drop continues without recovery; slow university bleed.
+visa_crackdown,2. Further Visa Crackdown + Fee Levy (-30%),4.51,20.98,22.87,27.17,30.32,5,9,11089,37490,Shorter Graduate Route + international student levy + £38.7k job wall kills demand.
+bnu_contagion,3. BNU Domino Licence Revocations (-38%),5.76,26.92,29.18,34.32,38.08,10,15,21821,48290,Home Office strips 8-14 more Post-92 sponsor licences like BNU; panic sweeps overseas markets.
+full_meltdown,4. Full UK Higher-Ed Meltdown (-48%),7.31,34.34,37.03,43.3,47.68,16,21,33472,61482,NAO's 15+ acute-risk universities exit/merge; overseas students abandon UK for Germany/UAE/Australia.

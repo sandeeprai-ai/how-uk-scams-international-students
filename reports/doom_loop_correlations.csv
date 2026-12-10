@@ -1,0 +1,10 @@
+,national_debt_gbp_tn,student_loan_debt_gbp_bn,avg_uk_private_rent_monthly_gbp,apps_per_grad_job,nhs_waiting_list_millions,race_hate_crimes_k,homeless_households_temp_k,water_sector_debt_gbp_bn,ofs_high_risk_universities
+national_debt_gbp_tn,1.0,0.992,0.971,0.983,0.959,0.933,0.979,0.992,0.948
+student_loan_debt_gbp_bn,0.992,1.0,0.982,0.995,0.945,0.919,0.992,0.999,0.963
+avg_uk_private_rent_monthly_gbp,0.971,0.982,1.0,0.978,0.908,0.843,0.993,0.98,0.99
+apps_per_grad_job,0.983,0.995,0.978,1.0,0.921,0.899,0.993,0.996,0.968
+nhs_waiting_list_millions,0.959,0.945,0.908,0.921,1.0,0.936,0.907,0.95,0.851
+race_hate_crimes_k,0.933,0.919,0.843,0.899,0.936,1.0,0.874,0.922,0.801
+homeless_households_temp_k,0.979,0.992,0.993,0.993,0.907,0.874,1.0,0.99,0.986
+water_sector_debt_gbp_bn,0.992,0.999,0.98,0.996,0.95,0.922,0.99,1.0,0.958
+ofs_high_risk_universities,0.948,0.963,0.99,0.968,0.851,0.801,0.986,0.958,1.0

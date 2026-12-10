@@ -1,0 +1,13 @@
+city,monthly_student_rent_gbp,upfront_months_demanded,monthly_living_ex_rent_gbp,legal_20hr_monthly_net_gbp,grad_entry_salary_gbp,city_housing_crisis_note,upfront_cash_rent_trap_gbp,monthly_total_cost_gbp,monthly_student_cash_deficit_gbp,grad_monthly_net_pay_gbp,rent_to_grad_net_pay_pct
+London,1380,12,620,1020,31500,Up to 12 months rent (£16.5k) demanded upfront cash; 20-hr work cap leaves -£980/mo hole.,16560,2000,-980,2183.0,63.2
+Bristol,1050,6,520,990,28500,Severe student housing shortage; private rents eat >53% of entry-level take-home pay.,6300,1570,-580,2003.0,52.4
+Edinburgh,1020,6,510,990,28000,Chronic flat bidding wars; students forced into hostels & 6-month upfront deposits.,6120,1530,-540,1973.0,51.7
+Oxford,1090,6,520,990,29000,One of the UK's least affordable cities relative to local wages.,6540,1610,-620,2033.0,53.6
+Manchester,940,6,490,980,27500,PBSA rents surged double-digits while graduate vacancies collapsed.,5640,1430,-450,1943.0,48.4
+High Wycombe,890,6,480,980,26500,Home of BNU—students paid London-fringe rents only for their uni's visa licence to be revoked.,5340,1370,-390,1883.0,47.3
+Birmingham,840,6,470,970,26500,Bankrupt council city slashing services while private landlords hike student rents.,5040,1310,-340,1883.0,44.6
+Leeds,830,6,470,970,26800,Damp student houses & 51-week PBSA traps eating graduate salaries.,4980,1300,-330,1901.0,43.7
+Coventry,790,6,460,960,26000,Coventry Uni slashing £95M while city relies heavily on shrinking overseas student cash.,4740,1250,-290,1853.0,42.6
+Cardiff,810,6,460,960,26200,Cardiff Uni axing 400 staff while student housing costs squeeze budgets.,4860,1270,-310,1865.0,43.4
+Newcastle,760,6,450,960,25800,Newcastle Uni cutting 300 jobs; low regional grad wages make £38.7k visa wall brutal.,4560,1210,-250,1841.0,41.3
+Dundee,710,6,440,950,25200,Dundee Uni needed £62M bailout; tiny local sponsored-job market leaves grads stranded.,4260,1150,-200,1805.0,39.3

@@ -1,0 +1,123 @@
+[
+  {
+    "filename": "home_office_visa_fees_unit_costs_oct2026.ods",
+    "agency": "UK Home Office (Visa Fees Transparency Data)",
+    "source_page": "https://www.gov.uk/government/publications/visa-fees-transparency-data",
+    "download_url": "https://assets.publishing.service.gov.uk/media/6ad7266be5db84746b479894/Copy_of_Fees__Unit_cost_table_08_October_2026_-_KM.ods",
+    "what_it_proves": "Official Home Office Fee vs Unit Processing Cost spreadsheet (8 Oct 2026) proving 210%-810% visa profit markups.",
+    "bytes": 20883,
+    "sha256": "99bccd3f572d672bc9308f4ad220a71695299d9b80513bbc611b44b9328397fd",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "slc_student_loans_england_2025_2026.xlsx",
+    "agency": "Student Loans Company (GOV.UK)",
+    "source_page": "https://www.gov.uk/government/statistics/student-loans-in-england-2025-to-2026",
+    "download_url": "https://assets.publishing.service.gov.uk/media/6a44d1241a04d4dae8b8155e/slcsp012026.xlsx",
+    "what_it_proves": "Official England student loan balance Excel workbook (\u00a3294.6B total debt mountain & \u00a3100k+ borrower bands).",
+    "bytes": 345455,
+    "sha256": "9e1e524997974aa3251bc138f07d97437cb551d7b3a1c944cad0be2bdd863dd1",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "home_office_hate_crime_ew_2025_2026_tables.ods",
+    "agency": "UK Home Office (Hate Crime Statistics)",
+    "source_page": "https://www.gov.uk/government/statistics/hate-crime-england-and-wales-year-ending-march-2026",
+    "download_url": "https://assets.publishing.service.gov.uk/media/6ac510c0a4449136071df94d/hate-crime-england-and-wales-2025-to-2026-data-tables.ods",
+    "what_it_proves": "Official England & Wales YE March 2026 Hate Crime data tables (146,825 total / 107,926 record race hate crimes).",
+    "bytes": 42275,
+    "sha256": "4f20854edb63ed79bf9da29c0b3d97391d233e168d2f87c3708e796c67736116",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "home_office_sponsorship_transparency_q3_2026.ods",
+    "agency": "UK Home Office (Migration Transparency Data)",
+    "source_page": "https://www.gov.uk/government/statistical-data-sets/migration-transparency-data",
+    "download_url": "https://assets.publishing.service.gov.uk/media/6b0581d76f387bc21cab8d91/sponsorship-transparency-data-jul-to-sep-2026.ods",
+    "what_it_proves": "Official Home Office Sponsorship Transparency tables (July-September 2026) tracking sponsor licensing & compliance.",
+    "bytes": 59714,
+    "sha256": "ec46adfcaf43ed4a7209e8fdd1e5a184d54ea43c31c45dff72b81c2e451a7b65",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "mhclg_rough_sleeping_oct2026.ods",
+    "agency": "MHCLG (Homelessness & Rough Sleeping)",
+    "source_page": "https://www.gov.uk/government/statistical-data-sets/tables-on-rough-sleeping",
+    "download_url": "https://assets.publishing.service.gov.uk/media/6b0828fb44b16eb36a9dbfaf/RSP_Management_Information_October_2026.ods",
+    "what_it_proves": "Official MHCLG Rough Sleeping management information tables (October 2026).",
+    "bytes": 56545,
+    "sha256": "cc3c7b68f3385625f5444a17d009e8a77658734bb7dbace129babad237e2a2b0",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "ons_uk_national_debt_gbp_bn_hf6w.csv",
+    "agency": "Office for National Statistics (ONS)",
+    "source_page": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/latest",
+    "download_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/hf6w/pusf",
+    "what_it_proves": "Official ONS Public Sector Net Debt ex. public sector banks (\u00a3 Billions, series HF6W) showing UK crossing \u00a33 Trillion.",
+    "bytes": 15410,
+    "sha256": "99a80a3d39e4c0c1af99d8e8f89a8d3af731b5935332fa779e9ce3b823e6cd22",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "ons_uk_national_debt_pct_gdp_hf6x.csv",
+    "agency": "Office for National Statistics (ONS)",
+    "source_page": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/latest",
+    "download_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/hf6x/pusf",
+    "what_it_proves": "Official ONS Public Sector Net Debt (% of GDP, series HF6X) showing ~94%-95% debt-to-GDP ratio.",
+    "bytes": 11437,
+    "sha256": "5fceddde01a12d6f5d86b55ecb91415d085598d42b397d154f9e03502eafe6e2",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "ons_uk_cpi_inflation_d7g7.csv",
+    "agency": "Office for National Statistics (ONS)",
+    "source_page": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/l55o/mm23",
+    "download_url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/inflationandpriceindices/timeseries/d7g7/mm23",
+    "what_it_proves": "Official ONS Consumer Price Inflation annual rate CSV eroding frozen domestic university tuition & real UK wages.",
+    "bytes": 10824,
+    "sha256": "4ffe4b42bb060a8138d1c55fc1442343ca77aa687e4428415545bc297a15ec6f",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "govuk_bnu_sponsor_licence_revoked_dec2026.json",
+    "agency": "UK Home Office (Official GOV.UK Release)",
+    "source_page": "https://www.gov.uk/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
+    "download_url": "https://www.gov.uk/api/content/government/news/buckinghamshire-new-universitys-student-sponsor-licence-revoked",
+    "what_it_proves": "Official GOV.UK announcement confirming BNU's international student sponsor licence revocation on Dec 3, 2026.",
+    "bytes": 15870,
+    "sha256": "14c7b4e187a05a6a3376245f4c189dd725a6fe7b6a6901ffb0c2bd31cd37b9cc",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "govuk_hs2_parliament_report_may2026.json",
+    "agency": "Department for Transport (GOV.UK)",
+    "source_page": "https://www.gov.uk/government/speeches/hs2-6-monthly-report-to-parliament-may-2026",
+    "download_url": "https://www.gov.uk/api/content/government/speeches/hs2-6-monthly-report-to-parliament-may-2026",
+    "what_it_proves": "Official DfT HS2 6-Monthly Report to Parliament (May 2026) documenting the \u00a387.7B-\u00a3102.7B cost blowout & delays.",
+    "bytes": 63035,
+    "sha256": "7e93f3b3df0d032445cd480ebc02afc3ecc7c81c938d07fe88fcd25d1dd831a3",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  },
+  {
+    "filename": "govuk_environment_agency_sewage_2025_2026.json",
+    "agency": "Environment Agency (GOV.UK)",
+    "source_page": "https://www.gov.uk/government/news/fewer-and-shorter-storm-overflow-spills-in-2025-new-monitoring-data-shows",
+    "download_url": "https://www.gov.uk/api/content/government/news/fewer-and-shorter-storm-overflow-spills-in-2025-new-monitoring-data-shows",
+    "what_it_proves": "Official Environment Agency storm overflow monitoring release documenting hundreds of thousands of raw sewage spills.",
+    "bytes": 20013,
+    "sha256": "bb56d10c16685b8f230d24ea9820853f1113dfd90bda7c6ffc45ec435dc93dd5",
+    "fetched_utc": "2026-12-10 18:41:36 UTC",
+    "http_status": 200
+  }
+]
